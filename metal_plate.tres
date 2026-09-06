@@ -1,0 +1,14 @@
+[gd_resource type="ORMMaterial3D" format=3 uid="uid://dlvg7t8f1r6lx"]
+
+[ext_resource type="Texture2D" uid="uid://cynftt4x1hxo" path="res://textures/metal_plate/metal_plate_02_diff_1k.jpg" id="1_vmt2e"]
+[ext_resource type="Texture2D" uid="uid://vnsq6n8ias48" path="res://textures/metal_plate/metal_plate_02_nor_gl_1k.jpg" id="2_wikqn"]
+[ext_resource type="Texture2D" uid="uid://bjl2br76j87mj" path="res://textures/metal_plate/metal_plate_02_arm_1k.jpg" id="3_x7tgt"]
+
+[resource]
+albedo_texture = ExtResource("1_vmt2e")
+orm_texture = ExtResource("3_x7tgt")
+normal_enabled = true
+normal_texture = ExtResource("2_wikqn")
+ao_enabled = true
+uv1_scale = Vector3(0.25, 0.25, 0.25)
+uv1_triplanar = true

@@ -1,0 +1,15 @@
+[gd_resource type="ORMMaterial3D" format=3 uid="uid://cndskamttrsx5"]
+
+[ext_resource type="Texture2D" uid="uid://cxrb3ybwykfw1" path="res://textures/marble_rocks/marble_rock_03_nor_gl_1k.png" id="1_d2jk2"]
+
+[resource]
+albedo_color = Color(1, 0.4392157, 0.21960784, 1)
+emission_enabled = true
+emission = Color(1, 0.44099998, 0.22000003, 1)
+emission_energy_multiplier = 1.22
+normal_enabled = true
+normal_scale = 5.0
+normal_texture = ExtResource("1_d2jk2")
+ao_enabled = true
+uv1_scale = Vector3(0.25, 0.25, 0.25)
+uv1_triplanar = true

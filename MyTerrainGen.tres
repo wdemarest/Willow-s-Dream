@@ -1,0 +1,8 @@
+[gd_resource type="VoxelGeneratorNoise" format=3 uid="uid://cgt5xub5hlxoa"]
+
+[ext_resource type="FastNoiseLite" uid="uid://ce4xvlb3vppen" path="res://MyGenNoise.tres" id="1_a6b72"]
+
+[resource]
+noise = ExtResource("1_a6b72")
+height_start = -190.0
+height_range = 250.0

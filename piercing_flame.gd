@@ -18,6 +18,10 @@ func _on_body_entered(body: Node3D) -> void:
 		
 		$Light.omni_range /= 2;
 		$Light.light_energy /= 3
-		$Light.light_color = Color(0.98, 0.804, 0.735, 1.0) 
+		$Light.light_color = Color(0.735, 0.964, 0.98, 1.0)
+		
+		#Color(0.98, 0.804, 0.735, 1.0)
+		
+		$"../../Player".piercingFlameCollected(1);
 	
 	

@@ -1,0 +1,16 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://kyxtcofhrgqm"]
+
+[ext_resource type="Texture2D" uid="uid://c10hkkhbu1exv" path="res://textures/marble_cliff/marble_cliff_05_diff_1k.jpg" id="1_688x3"]
+[ext_resource type="Texture2D" uid="uid://doc8gjnao6pd2" path="res://textures/marble_cliff/marble_cliff_05_ao_1k.jpg" id="2_w6lwu"]
+[ext_resource type="Texture2D" uid="uid://benqb66wgw6np" path="res://textures/marble_cliff/marble_cliff_05_nor_gl_1k.png" id="3_0u8jp"]
+
+[resource]
+albedo_texture = ExtResource("1_688x3")
+roughness_texture = ExtResource("1_688x3")
+roughness_texture_channel = 4
+normal_enabled = true
+normal_texture = ExtResource("3_0u8jp")
+ao_enabled = true
+ao_texture = ExtResource("2_w6lwu")
+uv1_scale = Vector3(0.125, 0.125, 0.125)
+uv1_triplanar = true

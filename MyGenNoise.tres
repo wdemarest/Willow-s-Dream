@@ -1,0 +1,6 @@
+[gd_resource type="FastNoiseLite" format=3 uid="uid://ce4xvlb3vppen"]
+
+[resource]
+frequency = 0.03
+fractal_octaves = 2
+metadata/_preview_in_3d_space_ = true

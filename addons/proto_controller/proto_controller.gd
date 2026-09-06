@@ -25,6 +25,11 @@ var emberPrefab = preload("res://ember.tscn")
 ## Can we press to enter freefly mode (noclip)?
 @export var can_freefly : bool = false
 
+## when you're heading downward at least this fast, gravity no longer affects you.
+@export var max_fall_speed : float = 35;
+
+@export var max_light_held : float = 4;
+
 @export_group("Speeds")
 ## Look around rotation speed.
 @export var look_speed : float = 0.002
@@ -37,16 +42,19 @@ var emberPrefab = preload("res://ember.tscn")
 ## How fast do we freefly?
 @export var freefly_speed : float = 25.0
 
-## when you're heading downward at least this fast, gravity no longer affects you.
-@export var max_fall_speed : float = 35;
+@export_group("Hook")
 ## how fast you throw the hook
 @export var throw_vel : float = 10.0
-## how fast you pull yourself toward the hook
-@export var player_reel_speed : float = 3.0
 ## minimum dot product for the hook to attach
 @export var hook_attach_threshold : float = 0;
+## how fast you pull yourself toward the hook
+@export var player_reel_speed : float = 3.0
 ## how close you can reel yourself into the hook
 @export var min_reel_dist : float = 1;
+## how fast you can let out more rope when hook is attached
+@export var extend_speed : float = 5;
+
+@export_group("Placement")
 ## how far you must be from the near side of the sphere you're placing 
 @export var placement_min_dist : float = 5;
 ## radius of placement
@@ -79,6 +87,8 @@ var freeflying : bool = false
 var hookOut : bool = false;
 var ropeLength = null;
 
+var light_held : float = 0;
+
 
 ## IMPORTANT REFERENCES
 @onready var head: Node3D = $Head
@@ -90,6 +100,9 @@ func _ready() -> void:
 	check_input_mappings()
 	look_rotation.y = rotation.y
 	look_rotation.x = head.rotation.x
+	
+	updateTerrainFrequency()
+	updateUiText()
 
 func _unhandled_input(event: InputEvent) -> void:
 	# Mouse capturing
@@ -123,8 +136,6 @@ func _physics_process(delta: float) -> void:
 		if not is_on_floor():
 			if velocity.y > -max_fall_speed:
 				velocity += get_gravity() * delta;
-			else:
-				print("WOAH SO FAST")
 
 	# Apply jumping
 	if can_jump:
@@ -141,20 +152,18 @@ func _physics_process(delta: float) -> void:
 	if can_move:
 		var input_dir := Input.get_vector(input_left, input_right, input_forward, input_back)
 		var move_dir := (transform.basis * Vector3(input_dir.x, 0, input_dir.y)).normalized()
-		if is_on_floor():
+		if is_on_floor() and not ropeLength:
 			if move_dir:
 				velocity.x = move_dir.x * move_speed
 				velocity.z = move_dir.z * move_speed
 			else:
+				#stop from sliding. unless hook out.
 				velocity.x = move_toward(velocity.x, 0, move_speed)
 				velocity.z = move_toward(velocity.z, 0, move_speed)
 		elif move_dir:
 			var currentVelInDir = velocity.dot(move_dir)
 			if currentVelInDir < move_speed:
 				velocity += move_dir * (min(move_speed * delta, move_speed - currentVelInDir));
-	else:
-		velocity.x = 0
-		velocity.y = 0
 	
 	var pos_before: Vector3 = $RopeConnect.global_position;
 	
@@ -202,9 +211,9 @@ func _physics_process(delta: float) -> void:
 			hookNoLongerOut()
 	
 	# Place
-	if Input.is_action_just_pressed("place"):
+	if Input.is_action_pressed("place"):
 		
-		if global_position.distance_to(hook.global_position) > placement_radius + placement_min_dist:
+		if hookOut and global_position.distance_to(hook.global_position) > placement_radius + placement_min_dist:
 			
 			voxel_tool.mode = VoxelTool.MODE_ADD
 			
@@ -242,7 +251,6 @@ func _physics_process(delta: float) -> void:
 			#ropeLength += 10;
 			
 	if Input.is_action_just_pressed("ember"):
-		#var ember = emberPrefab.instantiate()
 		var ember = load("res://ember.tscn").instantiate()
 		add_child(ember)
 		ember.reparent($"..")
@@ -252,9 +260,47 @@ func _physics_process(delta: float) -> void:
 		var initVel : Vector3 = dir.normalized() * throw_vel;
 		
 		ember.linear_velocity = initVel + velocity;
+	
+	
+	
+	if light_held > 0 and global_position.length() < 5:
+		throw_vel += light_held;
+		light_held = 0;
 		
+		print("throw_vel: ", throw_vel)
+		print("light_held: ", light_held)
 		
+		updateTerrainFrequency()
 		
+		updateUiText()
+		
+
+func updateTerrainScale():
+	var newTerrainScale = throw_vel/15;
+	
+	$"../VoxelTerrain".scale = Vector3(newTerrainScale, newTerrainScale, newTerrainScale)
+	$"../VoxelTerrain2".scale = Vector3(newTerrainScale, newTerrainScale, newTerrainScale)
+
+func updateTerrainFrequency():
+	
+	
+	
+	var terrain = $"../VoxelTerrain";
+	var terrain2 = $"../VoxelTerrain2";
+	
+	var generator: VoxelGenerator = terrain.generator
+	
+	generator.noise.frequency = (30 - (throw_vel / 2)) * 0.001;
+	
+	terrain.generator = null
+	terrain.generator = generator
+	
+	terrain2.generator = null
+	terrain2.generator = generator
+
+func updateUiText():
+	$Head/Camera3D/LightHeldText.text = str(int(light_held)) + "/" + str(int(max_light_held))
+	
 
 func hookNoLongerOut() -> void:
 	hookOut = false;
@@ -267,7 +313,9 @@ func simRope(pos_before: Vector3, delta: float) -> void:
 	if ropeLength:
 		var distToHook = $RopeConnect.global_position.distance_to(hook.position)
 		
-		ropeLength = min(ropeLength, distToHook);
+		ropeLength = min(ropeLength, distToHook)
+		
+		ropeLength = max(ropeLength, min_reel_dist)
 		
 		var dirToHook: Vector3 = (hook.global_position - $RopeConnect.global_position).normalized();
 		
@@ -275,12 +323,22 @@ func simRope(pos_before: Vector3, delta: float) -> void:
 			
 			global_position += dirToHook * (distToHook - ropeLength);
 			
-			var radial_speed: float = velocity.dot(-dirToHook);
-			if radial_speed > 0.0:
-				velocity += dirToHook * radial_speed
+			var radialSpeed: float = velocity.dot(-dirToHook);
+			if radialSpeed > 0.0:
+				var reduceRadialVelBy : float = radialSpeed;
+				
+				if Input.is_action_pressed("extend"):
+					reduceRadialVelBy -= extend_speed;
+					#make sure it isn't now < 0
+					reduceRadialVelBy = max(0, reduceRadialVelBy);
+				
+				velocity += dirToHook * reduceRadialVelBy
 		
-		if Input.is_action_pressed("reel") and distToHook > min_reel_dist:
+		if Input.is_action_pressed("reel") and distToHook > min_reel_dist + 0.1	:
 			setMinVelInDirection(dirToHook, player_reel_speed);
+			
+		if Input.is_action_pressed("extend"):
+			ropeLength += extend_speed * delta;
 
 
 func setMinVelInDirection(direction : Vector3, minVel : float):
@@ -349,8 +407,17 @@ func check_input_mappings():
 		can_freefly = false
 
 
-
 func _on_hook_collided(dotProduct:float) -> void:
 	if not ropeLength and hookOut and dotProduct > hook_attach_threshold:
 		ropeLength = position.distance_to(hook.position)+1000;
 		hook.set_deferred("freeze", true);
+
+
+func piercingFlameCollected(lightGained:float) -> void:
+	light_held += lightGained;
+	
+	if light_held > max_light_held:
+		light_held = max_light_held;
+	
+	print("light_held: ", light_held)
+	updateUiText()

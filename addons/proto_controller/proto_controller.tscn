@@ -40,9 +40,44 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.7, 0)
 fov = 100.0
 
 [node name="ThrowStart" type="Marker3D" parent="Head/Camera3D" unique_id=1840864622]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -1)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.1)
 
-[node name="TextureRect" type="TextureRect" parent="Head/Camera3D" unique_id=295653925]
+[node name="LightHeldText" type="Label" parent="Head/Camera3D" unique_id=1662687759]
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 42.0
+offset_top = -116.0
+offset_right = 140.0
+offset_bottom = -28.0
+grow_vertical = 0
+theme_override_colors/font_color = Color(0.98039216, 0.43137255, 0.21568628, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 64
+text = "0/4"
+horizontal_alignment = 2
+
+[node name="ThrowVelText" type="Label" parent="Head/Camera3D" unique_id=36546541]
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -145.0
+offset_top = -111.0
+offset_right = -47.0
+offset_bottom = -23.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_colors/font_color = Color(1, 0.94509804, 0.7019608, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 64
+text = "15"
+horizontal_alignment = 2
+
+[node name="Crosshair" type="TextureRect" parent="Head/Camera3D" unique_id=1100657052]
 modulate = Color(1, 1, 1, 0.33333334)
 anchors_preset = 8
 anchor_left = 0.5
