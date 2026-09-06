@@ -1,6 +1,6 @@
 [gd_resource type="VoxelGeneratorNoise" format=3 uid="uid://cgt5xub5hlxoa"]
 
-[ext_resource type="FastNoiseLite" uid="uid://ce4xvlb3vppen" path="res://MyGenNoise.tres" id="1_a6b72"]
+[ext_resource type="FastNoiseLite" uid="uid://ce4xvlb3vppen" path="res://generation/NoiseDefault0.tres" id="1_a6b72"]
 
 [resource]
 noise = ExtResource("1_a6b72")

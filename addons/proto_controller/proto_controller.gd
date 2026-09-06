@@ -283,10 +283,9 @@ func updateTerrainScale():
 
 func updateTerrainFrequency():
 	
-	
+	return
 	
 	var terrain = $"../VoxelTerrain";
-	var terrain2 = $"../VoxelTerrain2";
 	
 	var generator: VoxelGenerator = terrain.generator
 	
@@ -294,12 +293,11 @@ func updateTerrainFrequency():
 	
 	terrain.generator = null
 	terrain.generator = generator
-	
-	terrain2.generator = null
-	terrain2.generator = generator
+
 
 func updateUiText():
 	$Head/Camera3D/LightHeldText.text = str(int(light_held)) + "/" + str(int(max_light_held))
+	$Head/Camera3D/ThrowVelText.text = str(int(throw_vel))
 	
 
 func hookNoLongerOut() -> void:

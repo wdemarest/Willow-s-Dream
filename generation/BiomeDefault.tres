@@ -1,0 +1,58 @@
+[gd_resource type="VoxelGraphFunction" format=3 uid="uid://kr6n4oq4idit"]
+
+[ext_resource type="FastNoiseLite" uid="uid://ce4xvlb3vppen" path="res://generation/NoiseDefault0.tres" id="1_hrs5i"]
+
+[sub_resource type="Curve" id="Curve_qwfc7"]
+_limits = [-1.0, 1.0, -150.0, 150.0]
+_data = [Vector2(-150, -1), 0.0, 0.010000001, 0, 1, Vector2(0, 0.5), 0.0, 0.0, 0, 0, Vector2(150, -1), -0.010000001, 0.0, 1, 0]
+point_count = 3
+
+[resource]
+graph_data = {
+"connections": [[1, 0, 3, 0], [2, 0, 4, 0], [3, 0, 7, 0], [4, 0, 5, 0], [5, 0, 3, 1]],
+"nodes": {
+"1": {
+"auto_connect": true,
+"gui_position": Vector2(131.32245, -514.65576),
+"name": &"First Custom Noise",
+"noise": ExtResource("1_hrs5i"),
+"type": "Noise3D",
+"x": 0.0,
+"y": 0.0,
+"z": 0.0
+},
+"2": {
+"gui_position": Vector2(91.32245, -174.65578),
+"type": "InputY"
+},
+"3": {
+"gui_position": Vector2(591.32245, -214.65578),
+"type": "Add"
+},
+"4": {
+"curve": SubResource("Curve_qwfc7"),
+"gui_position": Vector2(211.32245, -174.65578),
+"type": "Curve"
+},
+"5": {
+"b": 1.0,
+"gui_position": Vector2(391.32245, -174.65578),
+"type": "Multiply"
+},
+"6": {
+"gui_position": Vector2(131.32245, -294.65576),
+"gui_size": Vector2(195.57953, 84.336914),
+"text": "density by height
+",
+"type": "Comment"
+},
+"7": {
+"auto_connect": true,
+"gui_position": Vector2(820, -220),
+"type": "OutputSDF"
+}
+},
+"version": 2
+}
+input_definitions = [["x", "InputX", 0], ["y", "InputY", 0], ["z", "InputZ", 0]]
+output_definitions = [["sdf", "OutputSDF", 0]]
