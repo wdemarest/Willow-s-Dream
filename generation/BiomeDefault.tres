@@ -2,18 +2,33 @@
 
 [ext_resource type="FastNoiseLite" uid="uid://ce4xvlb3vppen" path="res://generation/NoiseDefault0.tres" id="1_hrs5i"]
 
+[sub_resource type="Curve" id="Curve_hrs5i"]
+_limits = [0.0, 1.0, -1.0, 1.0]
+_data = [Vector2(-1, 0), 0.0, 0.5, 0, 1, Vector2(1, 1), 0.5, 0.0, 1, 0]
+point_count = 2
+
+[sub_resource type="Curve" id="Curve_oxeo5"]
+_limits = [0.0, 1.0, -1.0, 1.0]
+_data = [Vector2(-1, 0), 0.0, 0.5, 0, 1, Vector2(1, 1), 0.5, 0.0, 1, 0]
+point_count = 2
+
 [sub_resource type="Curve" id="Curve_qwfc7"]
 _limits = [-1.0, 1.0, -150.0, 150.0]
 _data = [Vector2(-150, -1), 0.0, 0.010000001, 0, 1, Vector2(0, 0.5), 0.0, 0.0, 0, 0, Vector2(150, -1), -0.010000001, 0.0, 1, 0]
 point_count = 3
 
+[sub_resource type="ZN_FastNoiseLite" id="ZN_FastNoiseLite_hrs5i"]
+period = 33.0001
+fractal_octaves = 2
+fractal_ping_pong_strength = 0.0
+
 [resource]
 graph_data = {
-"connections": [[1, 0, 3, 0], [2, 0, 4, 0], [3, 0, 7, 0], [4, 0, 5, 0], [5, 0, 3, 1]],
+"connections": [[1, 0, 3, 0], [2, 0, 4, 0], [3, 0, 7, 0], [4, 0, 3, 1]],
 "nodes": {
 "1": {
 "auto_connect": true,
-"gui_position": Vector2(131.32245, -514.65576),
+"gui_position": Vector2(-320, -600),
 "name": &"First Custom Noise",
 "noise": ExtResource("1_hrs5i"),
 "type": "Noise3D",
@@ -21,23 +36,59 @@ graph_data = {
 "y": 0.0,
 "z": 0.0
 },
+"10": {
+"a": 0.0,
+"b": 0.0,
+"gui_position": Vector2(40, -860),
+"type": "Multiply"
+},
+"11": {
+"a": 0.0,
+"b": -1.0,
+"gui_position": Vector2(-640, -680),
+"type": "Multiply"
+},
+"12": {
+"curve": SubResource("Curve_hrs5i"),
+"gui_position": Vector2(-420, -680),
+"type": "Curve",
+"x": 0.0
+},
+"13": {
+"curve": SubResource("Curve_oxeo5"),
+"gui_position": Vector2(-420, -820),
+"type": "Curve",
+"x": 0.0
+},
+"14": {
+"a": 0.0,
+"b": 0.0,
+"gui_position": Vector2(280, -740),
+"type": "Add"
+},
+"16": {
+"gui_position": Vector2(-1000, -760),
+"type": "InputZ"
+},
+"17": {
+"gui_position": Vector2(-900, -760),
+"max": 1.0,
+"min": -1.0,
+"type": "Clamp",
+"x": 0.0
+},
 "2": {
 "gui_position": Vector2(91.32245, -174.65578),
 "type": "InputY"
 },
 "3": {
-"gui_position": Vector2(591.32245, -214.65578),
+"gui_position": Vector2(580, -220),
 "type": "Add"
 },
 "4": {
 "curve": SubResource("Curve_qwfc7"),
 "gui_position": Vector2(211.32245, -174.65578),
 "type": "Curve"
-},
-"5": {
-"b": 1.0,
-"gui_position": Vector2(391.32245, -174.65578),
-"type": "Multiply"
 },
 "6": {
 "gui_position": Vector2(131.32245, -294.65576),
@@ -50,6 +101,21 @@ graph_data = {
 "auto_connect": true,
 "gui_position": Vector2(820, -220),
 "type": "OutputSDF"
+},
+"8": {
+"auto_connect": true,
+"gui_position": Vector2(-280, -1020),
+"noise": SubResource("ZN_FastNoiseLite_hrs5i"),
+"type": "FastNoise3D",
+"x": 0.0,
+"y": 0.0,
+"z": 0.0
+},
+"9": {
+"a": 0.0,
+"b": 0.0,
+"gui_position": Vector2(40, -680),
+"type": "Multiply"
 }
 },
 "version": 2

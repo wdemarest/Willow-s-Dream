@@ -49,7 +49,7 @@ mesh_optimization_enabled = true
 [node name="GenManager" type="Node" parent="." unique_id=1886316961]
 script = ExtResource("1_iotsf")
 clustersToPlace = 9
-maxHorizDist = 500.0
+maxHorizDist = 750.0
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=2124938892]
 environment = SubResource("Environment_feb5d")
@@ -116,7 +116,16 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -150, 0)
 size = Vector3(1000, 1, 1000)
 
 [node name="CSGBox3D2" type="CSGBox3D" parent="." unique_id=1380926414]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -30, 0)
-size = Vector3(1, 1, 1000)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 125, 0, 0)
+size = Vector3(5, 1000, 5)
+
+[node name="CSGBox3D3" type="CSGBox3D" parent="." unique_id=856798811]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 400, 0, 0)
+size = Vector3(5, 1000, 5)
+
+[node name="CSGBox3D4" type="CSGBox3D" parent="." unique_id=1000967835]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -50, 0)
+visible = false
+size = Vector3(1000, 1, 1000)
 
 [connection signal="hookCollided" from="Hook" to="Player" method="_on_hook_collided"]

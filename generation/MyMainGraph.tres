@@ -1,12 +1,9 @@
 [gd_resource type="VoxelGeneratorGraph" format=3 uid="uid://cgsfxi7cjacbl"]
 
+[ext_resource type="VoxelGraphFunction" uid="uid://vpithcv8r3c0" path="res://generation/BiomeTwists.tres" id="1_xdgt3"]
 [ext_resource type="VoxelGraphFunction" uid="uid://c4yr3tunmy3ax" path="res://generation/BiomeTutorial.tres" id="2_xwsvl"]
+[ext_resource type="VoxelGraphFunction" uid="uid://bcsubpk46xgbq" path="res://generation/SelectorByHorizDist.tres" id="3_xdgt3"]
 [ext_resource type="VoxelGraphFunction" uid="uid://kr6n4oq4idit" path="res://generation/BiomeDefault.tres" id="3_xwsvl"]
-
-[sub_resource type="Curve" id="Curve_sag4k"]
-_limits = [-3.0, 1.0, -150.0, 150.0]
-_data = [Vector2(-150, -3), 0.0, 0.04, 0, 1, Vector2(-100, -1), 0.0, 0.01, 0, 1, Vector2(0, 0), 0.0, 0.0, 0, 0, Vector2(100, -1), -0.01, 0.0, 1, 0, Vector2(150, -3), -0.04, 0.0, 1, 0]
-point_count = 5
 
 [sub_resource type="ZN_FastNoiseLite" id="ZN_FastNoiseLite_tgl6r"]
 seed = 1000
@@ -19,85 +16,18 @@ point_count = 7
 
 [sub_resource type="ZN_FastNoiseLite" id="ZN_FastNoiseLite_veh65"]
 
-[sub_resource type="ZN_FastNoiseLite" id="ZN_FastNoiseLite_am2we"]
-period = 64.0001
-
-[sub_resource type="ZN_FastNoiseLite" id="ZN_FastNoiseLite_sag4k"]
-seed = 1000
-period = 64.0001
+[sub_resource type="Curve" id="Curve_83pe2"]
+_limits = [0.0, 1.0, 100.0, 150.0]
+_data = [Vector2(100, 0), 0.0, 0.020000001, 0, 1, Vector2(150, 1), 0.020000001, 0.0, 1, 0]
+point_count = 2
 
 [resource]
 graph_data = {
-"connections": [[101, 0, 98, 0], [102, 0, 99, 0], [102, 0, 103, 0], [104, 0, 106, 0], [104, 0, 87, 0], [139, 0, 145, 0], [121, 0, 122, 0], [122, 0, 123, 0], [126, 0, 131, 0], [128, 0, 129, 0], [129, 0, 130, 0], [141, 0, 137, 0], [13, 0, 14, 4], [130, 0, 131, 1], [131, 0, 144, 0], [132, 0, 133, 0], [133, 0, 134, 0], [134, 0, 135, 0], [135, 0, 139, 1], [136, 0, 141, 0], [137, 0, 138, 0], [138, 0, 139, 0], [14, 0, 17, 1], [17, 0, 22, 0], [145, 0, 144, 1], [18, 0, 14, 3], [19, 0, 14, 5], [22, 0, 29, 0], [28, 0, 4, 0], [29, 0, 28, 1], [46, 0, 70, 0], [46, 0, 84, 0], [54, 0, 86, 0], [84, 0, 73, 0], [84, 0, 102, 0], [86, 0, 101, 0], [87, 0, 107, 0], [87, 0, 125, 0], [92, 0, 93, 0], [92, 0, 104, 0], [98, 0, 92, 0], [99, 0, 92, 1], [219, 0, 28, 0]],
+"connections": [[261, 0, 260, 0], [126, 0, 131, 0], [304, 0, 28, 1], [128, 0, 129, 0], [314, 0, 313, 0], [129, 0, 130, 0], [262, 0, 259, 1], [141, 0, 137, 0], [13, 0, 14, 4], [130, 0, 131, 1], [131, 0, 144, 0], [259, 0, 260, 1], [132, 0, 133, 0], [133, 0, 134, 0], [134, 0, 135, 0], [135, 0, 139, 1], [136, 0, 141, 0], [258, 0, 263, 0], [137, 0, 138, 0], [273, 0, 274, 0], [273, 0, 275, 0], [138, 0, 139, 0], [268, 0, 264, 0], [139, 0, 145, 0], [14, 0, 17, 1], [17, 0, 22, 0], [145, 0, 144, 1], [18, 0, 14, 3], [19, 0, 14, 5], [22, 0, 29, 0], [257, 0, 262, 0], [263, 0, 261, 0], [264, 0, 259, 0], [264, 0, 272, 0], [264, 0, 273, 0], [275, 0, 261, 1], [275, 0, 276, 0], [28, 0, 4, 0], [29, 0, 28, 0], [305, 0, 306, 0], [306, 0, 304, 2], [307, 0, 308, 0], [308, 0, 309, 2], [309, 0, 304, 3], [313, 0, 309, 3], [316, 0, 315, 0]],
 "nodes": {
-"101": {
-"b": 0.8,
-"gui_position": Vector2(-4120, -1700),
-"type": "Add"
-},
-"102": {
-"b": 0.8,
-"gui_position": Vector2(-4120, -1460),
-"type": "Add"
-},
-"103": {
-"fraction_period": 10.0,
-"gui_position": Vector2(-3920, -1340),
-"max_value": 1.0,
-"min_value": -1.0,
-"mode": 1,
-"type": "SdfPreview"
-},
-"104": {
-"b": 0.8,
-"gui_position": Vector2(-3580, -1700),
-"type": "Subtract"
-},
-"106": {
-"fraction_period": 10.0,
-"gui_position": Vector2(-3440, -1500),
-"max_value": 1.0,
-"min_value": -1.0,
-"mode": 1,
-"type": "SdfPreview"
-},
-"107": {
-"fraction_period": 10.0,
-"gui_position": Vector2(-3040, -1480),
-"max_value": 1.0,
-"min_value": -1.0,
-"mode": 1,
-"type": "SdfPreview"
-},
-"121": {
-"gui_position": Vector2(-3260, -1040),
-"type": "InputY"
-},
-"122": {
-"curve": SubResource("Curve_sag4k"),
-"gui_position": Vector2(-3140, -1040),
-"type": "Curve"
-},
-"123": {
-"b": 1.0,
-"gui_position": Vector2(-2960, -1040),
-"type": "Multiply"
-},
-"124": {
-"gui_position": Vector2(-3220, -1160),
-"gui_size": Vector2(195.57953, 84.336914),
-"text": "density by height
-",
-"type": "Comment"
-},
-"125": {
-"b": 0.0,
-"gui_position": Vector2(-2760, -1080),
-"type": "Add"
-},
 "126": {
 "auto_connect": true,
-"gui_position": Vector2(-3740, -760),
+"gui_position": Vector2(-1960, -340),
 "noise": SubResource("ZN_FastNoiseLite_tgl6r"),
 "type": "FastNoise3D",
 "x": 0.0,
@@ -105,78 +35,78 @@ graph_data = {
 "z": 0.0
 },
 "127": {
-"gui_position": Vector2(-3780, -540),
+"gui_position": Vector2(-2000, -120),
 "gui_size": Vector2(195.57953, 84.336914),
 "text": "density by height
 ",
 "type": "Comment"
 },
 "128": {
-"gui_position": Vector2(-3860, -420),
+"gui_position": Vector2(-2080, 0),
 "type": "InputY"
 },
 "129": {
 "curve": SubResource("Curve_veh65"),
-"gui_position": Vector2(-3720, -420),
+"gui_position": Vector2(-1940, 0),
 "type": "Curve"
 },
 "13": {
-"gui_position": Vector2(-100, 980),
+"gui_position": Vector2(-120, 940),
 "type": "InputY"
 },
 "130": {
 "b": 1.0,
-"gui_position": Vector2(-3520, -420),
+"gui_position": Vector2(-1740, 0),
 "type": "Multiply"
 },
 "131": {
-"gui_position": Vector2(-3320, -460),
+"gui_position": Vector2(-1540, -40),
 "type": "Add"
 },
 "132": {
 "auto_connect": true,
-"gui_position": Vector2(-4220, -140),
+"gui_position": Vector2(-2440, 280),
 "noise": SubResource("ZN_FastNoiseLite_veh65"),
 "type": "FastNoise2D",
 "x": 0.0,
 "y": 0.0
 },
 "133": {
-"gui_position": Vector2(-4020, -140),
+"gui_position": Vector2(-2240, 280),
 "p": 2.0,
 "type": "Pow"
 },
 "134": {
 "b": 16.0,
-"gui_position": Vector2(-3840, -140),
+"gui_position": Vector2(-2060, 280),
 "type": "Multiply"
 },
 "135": {
 "b": 4.0,
-"gui_position": Vector2(-3660, -140),
+"gui_position": Vector2(-1880, 280),
 "type": "Subtract"
 },
 "136": {
-"gui_position": Vector2(-4220, -280),
+"gui_position": Vector2(-2440, 140),
 "type": "InputY"
 },
 "137": {
-"gui_position": Vector2(-3840, -280),
+"gui_position": Vector2(-2060, 140),
 "p": 2.0,
 "type": "Pow"
 },
 "138": {
 "b": 0.04,
-"gui_position": Vector2(-3660, -280),
+"gui_position": Vector2(-1880, 140),
 "type": "Multiply"
 },
 "139": {
-"gui_position": Vector2(-3480, -180),
+"gui_position": Vector2(-1700, 240),
 "type": "Add"
 },
 "14": {
 "auto_connect": true,
-"gui_position": Vector2(20, 800),
+"gui_position": Vector2(0, 760),
 "type": "Distance3D",
 "x0": 0.0,
 "y0": 0.0,
@@ -184,54 +114,126 @@ graph_data = {
 },
 "141": {
 "b": 38.0,
-"gui_position": Vector2(-4040, -280),
+"gui_position": Vector2(-2260, 140),
 "type": "Add"
 },
 "144": {
-"gui_position": Vector2(-3100, -220),
+"gui_position": Vector2(-1320, 200),
 "type": "Subtract"
 },
 "145": {
-"gui_position": Vector2(-3280, -200),
+"gui_position": Vector2(-1500, 220),
 "max": 0.0,
 "min": -10.0,
 "type": "Clamp"
 },
 "17": {
 "a": 15.0,
-"gui_position": Vector2(240, 800),
+"gui_position": Vector2(220, 760),
 "type": "Subtract"
 },
 "18": {
-"gui_position": Vector2(-100, 900),
+"gui_position": Vector2(-120, 860),
 "type": "InputX"
 },
 "19": {
-"gui_position": Vector2(-100, 1060),
+"gui_position": Vector2(-120, 1020),
 "type": "InputZ"
-},
-"218": {
-"_function": ExtResource("2_xwsvl"),
-"auto_connect": true,
-"gui_position": Vector2(20, 120),
-"type": "Function",
-"x": 0.0,
-"y": 0.0,
-"z": 0.0
-},
-"219": {
-"_function": ExtResource("3_xwsvl"),
-"auto_connect": true,
-"gui_position": Vector2(40, -80),
-"type": "Function",
-"x": 0.0,
-"y": 0.0,
-"z": 0.0
 },
 "22": {
 "b": 0.0,
-"gui_position": Vector2(480, 800),
+"gui_position": Vector2(460, 760),
 "type": "Max"
+},
+"257": {
+"_function": ExtResource("2_xwsvl"),
+"auto_connect": true,
+"gui_position": Vector2(3240, -1040),
+"type": "Function",
+"x": 0.0,
+"y": 0.0,
+"z": 0.0
+},
+"258": {
+"_function": ExtResource("3_xwsvl"),
+"auto_connect": true,
+"gui_position": Vector2(3420, -1580),
+"type": "Function",
+"x": 0.0,
+"y": 0.0,
+"z": 0.0
+},
+"259": {
+"gui_position": Vector2(4020, -1180),
+"type": "Multiply"
+},
+"260": {
+"gui_position": Vector2(4260, -1220),
+"type": "Add"
+},
+"261": {
+"gui_position": Vector2(4040, -1360),
+"type": "Multiply"
+},
+"262": {
+"gui_position": Vector2(3440, -1040),
+"max": 1.0,
+"min": -1.0,
+"type": "Clamp"
+},
+"263": {
+"gui_position": Vector2(3600, -1580),
+"max": 1.0,
+"min": -1.0,
+"type": "Clamp"
+},
+"264": {
+"curve": SubResource("Curve_83pe2"),
+"gui_position": Vector2(2960, -1220),
+"type": "Curve"
+},
+"268": {
+"auto_connect": true,
+"gui_position": Vector2(2680, -1260),
+"type": "Distance2D",
+"x0": 0.0,
+"x1": 0.0,
+"y0": 0.0,
+"y1": 0.0
+},
+"272": {
+"fraction_period": 10.0,
+"gui_position": Vector2(3000, -1040),
+"max_value": 1.0,
+"min_value": -1.0,
+"mode": 0,
+"type": "SdfPreview"
+},
+"273": {
+"b": -1.0,
+"gui_position": Vector2(3160, -1360),
+"type": "Multiply"
+},
+"274": {
+"fraction_period": 10.0,
+"gui_position": Vector2(3340, -1240),
+"max_value": 1.0,
+"min_value": -1.0,
+"mode": 0,
+"type": "SdfPreview"
+},
+"275": {
+"b": 1.0,
+"gui_position": Vector2(3360, -1360),
+"type": "Add"
+},
+"276": {
+"fraction_period": 10.0,
+"gui_position": Vector2(3600, -1260),
+"max_value": 1.0,
+"min_value": -1.0,
+"mode": 0,
+"type": "SdfPreview"
 },
 "28": {
 "gui_position": Vector2(860, 760),
@@ -239,11 +241,95 @@ graph_data = {
 },
 "29": {
 "b": 0.1,
-"gui_position": Vector2(660, 800),
+"gui_position": Vector2(640, 760),
 "type": "Multiply"
 },
+"304": {
+"BiomeInner": 0.0,
+"BiomeOuter": 0.0,
+"TransitionDist": 125.0,
+"TransitionWidth": 50.0,
+"_function": ExtResource("3_xdgt3"),
+"auto_connect": true,
+"gui_position": Vector2(540, 1280),
+"type": "Function",
+"x": 0.0,
+"z": 0.0
+},
+"305": {
+"_function": ExtResource("2_xwsvl"),
+"auto_connect": true,
+"gui_position": Vector2(120, 1340),
+"type": "Function",
+"x": 0.0,
+"y": 0.0,
+"z": 0.0
+},
+"306": {
+"gui_position": Vector2(300, 1340),
+"max": 1.0,
+"min": -1.0,
+"type": "Clamp"
+},
+"307": {
+"_function": ExtResource("3_xwsvl"),
+"auto_connect": true,
+"gui_position": Vector2(120, 1640),
+"type": "Function",
+"x": 0.0,
+"y": 0.0,
+"z": 0.0
+},
+"308": {
+"gui_position": Vector2(300, 1640),
+"max": 1.0,
+"min": -1.0,
+"type": "Clamp"
+},
+"309": {
+"BiomeInner": 0.0,
+"BiomeOuter": 0.0,
+"TransitionDist": 400.0,
+"TransitionWidth": 50.0,
+"_function": ExtResource("3_xdgt3"),
+"auto_connect": true,
+"gui_position": Vector2(540, 1580),
+"type": "Function",
+"x": 0.0,
+"z": 0.0
+},
+"313": {
+"gui_position": Vector2(300, 1940),
+"max": 1.0,
+"min": -1.0,
+"type": "Clamp"
+},
+"314": {
+"_function": ExtResource("1_xdgt3"),
+"auto_connect": true,
+"gui_position": Vector2(120, 1940),
+"type": "Function",
+"x": 0.0,
+"y": 0.0,
+"z": 0.0
+},
+"315": {
+"gui_position": Vector2(559.64844, 1047.6774),
+"max": 1.0,
+"min": -1.0,
+"type": "Clamp"
+},
+"316": {
+"_function": ExtResource("3_xwsvl"),
+"auto_connect": true,
+"gui_position": Vector2(379.64847, 1047.6774),
+"type": "Function",
+"x": 0.0,
+"y": 0.0,
+"z": 0.0
+},
 "37": {
-"gui_position": Vector2(40, 680),
+"gui_position": Vector2(20, 640),
 "text": "clear area around home base
 ",
 "type": "Comment"
@@ -252,73 +338,6 @@ graph_data = {
 "auto_connect": true,
 "gui_position": Vector2(1100, 760),
 "type": "OutputSDF"
-},
-"46": {
-"auto_connect": true,
-"gui_position": Vector2(-4500, -1460),
-"noise": SubResource("ZN_FastNoiseLite_am2we"),
-"type": "FastNoise3D",
-"x": 0.0,
-"y": 0.0,
-"z": 0.0
-},
-"54": {
-"auto_connect": true,
-"gui_position": Vector2(-4500, -1700),
-"noise": SubResource("ZN_FastNoiseLite_sag4k"),
-"type": "FastNoise3D",
-"x": 0.0,
-"y": 0.0,
-"z": 0.0
-},
-"70": {
-"fraction_period": 10.0,
-"gui_position": Vector2(-4300, -1340),
-"max_value": 1.0,
-"min_value": -1.0,
-"mode": 1,
-"type": "SdfPreview"
-},
-"73": {
-"fraction_period": 10.0,
-"gui_position": Vector2(-4120, -1340),
-"max_value": 1.0,
-"min_value": -1.0,
-"mode": 1,
-"type": "SdfPreview"
-},
-"84": {
-"gui_position": Vector2(-4280, -1460),
-"type": "Abs"
-},
-"86": {
-"gui_position": Vector2(-4280, -1700),
-"type": "Abs"
-},
-"87": {
-"b": 3.0,
-"gui_position": Vector2(-2980, -1660),
-"type": "Multiply"
-},
-"92": {
-"gui_position": Vector2(-3760, -1700),
-"type": "Multiply"
-},
-"93": {
-"fraction_period": 10.0,
-"gui_position": Vector2(-3660, -1340),
-"max_value": 1.0,
-"min_value": -1.0,
-"mode": 1,
-"type": "SdfPreview"
-},
-"98": {
-"gui_position": Vector2(-3920, -1700),
-"type": "Relay"
-},
-"99": {
-"gui_position": Vector2(-3920, -1460),
-"type": "Relay"
 }
 },
 "version": 2
