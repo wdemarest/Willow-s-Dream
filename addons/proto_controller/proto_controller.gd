@@ -14,6 +14,9 @@ var emberPrefab = preload("res://ember.tscn")
 
 
 
+
+
+
 ## Can we move around?
 @export var can_move : bool = true
 ## Are we affected by gravity?
@@ -275,6 +278,17 @@ func _physics_process(delta: float) -> void:
 		
 		updateUiText()
 		
+	
+	var piercing_lights = get_tree().get_nodes_in_group("piercing_lights")
+	
+	var piercing_light_pos_array : Array[Vector3] = [];
+	
+	for i in piercing_lights:
+		piercing_light_pos_array.append(i.global_position)
+	
+	$"../VoxelTerrain".material_override.set_shader_parameter("light_positions", piercing_light_pos_array);
+	
+
 
 func updateTerrainScale():
 	var newTerrainScale = throw_vel/15;
