@@ -3,7 +3,8 @@ extends Node
 var PiercingFlamePrefab = preload("res://piercing_flame.tscn")
 
 @export var clustersToPlace : int = 20;
-@export var heightRange : float = 300;
+## how high/low a cluster's center can be
+@export var heightRange : float = 50;
 @export var maxHorizDist : float = 1000;
 @export var minHorizDist : float = 150;
 @export var clusterMaxRadius : float = 50;
@@ -13,7 +14,7 @@ func _ready() -> void:
 	for i in clustersToPlace:
 		
 		
-		var height = (randf() - 0.5) * heightRange;
+		var height = (randf() - 0.5) * 2 * heightRange;
 		var horizontalPos : Vector2 = _random_inside_unit_circle()
 		horizontalPos *= maxHorizDist;
 		

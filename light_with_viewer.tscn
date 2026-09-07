@@ -10,5 +10,5 @@ omni_attenuation = 0.7
 script = ExtResource("1_n1blf")
 
 [node name="VoxelViewer" type="VoxelViewer" parent="." unique_id=1626179511]
-view_distance = 32
+view_distance = 0
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.6999998, 0)

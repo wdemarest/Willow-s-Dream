@@ -1,7 +1,7 @@
 [gd_resource type="VoxelGeneratorGraph" format=3 uid="uid://cgsfxi7cjacbl"]
 
 [ext_resource type="VoxelGraphFunction" uid="uid://vpithcv8r3c0" path="res://generation/BiomeTwists.tres" id="1_xdgt3"]
-[ext_resource type="VoxelGraphFunction" uid="uid://c4yr3tunmy3ax" path="res://generation/BiomeTutorial.tres" id="2_xwsvl"]
+[ext_resource type="VoxelGraphFunction" uid="uid://dkhnheo1yhaje" path="res://generation/BiomeTutorial.tres" id="2_xwsvl"]
 [ext_resource type="VoxelGraphFunction" uid="uid://bcsubpk46xgbq" path="res://generation/SelectorByHorizDist.tres" id="3_xdgt3"]
 [ext_resource type="VoxelGraphFunction" uid="uid://kr6n4oq4idit" path="res://generation/BiomeDefault.tres" id="3_xwsvl"]
 
@@ -16,14 +16,9 @@ point_count = 7
 
 [sub_resource type="ZN_FastNoiseLite" id="ZN_FastNoiseLite_veh65"]
 
-[sub_resource type="Curve" id="Curve_83pe2"]
-_limits = [0.0, 1.0, 100.0, 150.0]
-_data = [Vector2(100, 0), 0.0, 0.020000001, 0, 1, Vector2(150, 1), 0.020000001, 0.0, 1, 0]
-point_count = 2
-
 [resource]
 graph_data = {
-"connections": [[261, 0, 260, 0], [126, 0, 131, 0], [304, 0, 28, 1], [128, 0, 129, 0], [314, 0, 313, 0], [129, 0, 130, 0], [262, 0, 259, 1], [141, 0, 137, 0], [13, 0, 14, 4], [130, 0, 131, 1], [131, 0, 144, 0], [259, 0, 260, 1], [132, 0, 133, 0], [133, 0, 134, 0], [134, 0, 135, 0], [135, 0, 139, 1], [136, 0, 141, 0], [258, 0, 263, 0], [137, 0, 138, 0], [273, 0, 274, 0], [273, 0, 275, 0], [138, 0, 139, 0], [268, 0, 264, 0], [139, 0, 145, 0], [14, 0, 17, 1], [17, 0, 22, 0], [145, 0, 144, 1], [18, 0, 14, 3], [19, 0, 14, 5], [22, 0, 29, 0], [257, 0, 262, 0], [263, 0, 261, 0], [264, 0, 259, 0], [264, 0, 272, 0], [264, 0, 273, 0], [275, 0, 261, 1], [275, 0, 276, 0], [28, 0, 4, 0], [29, 0, 28, 0], [305, 0, 306, 0], [306, 0, 304, 2], [307, 0, 308, 0], [308, 0, 309, 2], [309, 0, 304, 3], [313, 0, 309, 3], [316, 0, 315, 0]],
+"connections": [[126, 0, 131, 0], [304, 0, 28, 1], [128, 0, 129, 0], [314, 0, 313, 0], [129, 0, 130, 0], [141, 0, 137, 0], [13, 0, 14, 4], [130, 0, 131, 1], [131, 0, 144, 0], [132, 0, 133, 0], [133, 0, 134, 0], [134, 0, 135, 0], [135, 0, 139, 1], [136, 0, 141, 0], [137, 0, 138, 0], [337, 0, 306, 0], [138, 0, 139, 0], [139, 0, 145, 0], [14, 0, 17, 1], [17, 0, 22, 0], [145, 0, 144, 1], [18, 0, 14, 3], [19, 0, 14, 5], [22, 0, 29, 0], [28, 0, 4, 0], [29, 0, 28, 0], [306, 0, 304, 2], [307, 0, 308, 0], [308, 0, 309, 2], [308, 0, 304, 3], [313, 0, 309, 3]],
 "nodes": {
 "126": {
 "auto_connect": true,
@@ -51,7 +46,7 @@ graph_data = {
 "type": "Curve"
 },
 "13": {
-"gui_position": Vector2(-120, 940),
+"gui_position": Vector2(-480, 480),
 "type": "InputY"
 },
 "130": {
@@ -106,7 +101,7 @@ graph_data = {
 },
 "14": {
 "auto_connect": true,
-"gui_position": Vector2(0, 760),
+"gui_position": Vector2(-360, 300),
 "type": "Distance3D",
 "x0": 0.0,
 "y0": 0.0,
@@ -129,144 +124,45 @@ graph_data = {
 },
 "17": {
 "a": 15.0,
-"gui_position": Vector2(220, 760),
+"gui_position": Vector2(-140, 300),
 "type": "Subtract"
 },
 "18": {
-"gui_position": Vector2(-120, 860),
+"gui_position": Vector2(-480, 400),
 "type": "InputX"
 },
 "19": {
-"gui_position": Vector2(-120, 1020),
+"gui_position": Vector2(-480, 560),
 "type": "InputZ"
 },
 "22": {
 "b": 0.0,
-"gui_position": Vector2(460, 760),
+"gui_position": Vector2(100, 300),
 "type": "Max"
 },
-"257": {
-"_function": ExtResource("2_xwsvl"),
-"auto_connect": true,
-"gui_position": Vector2(3240, -1040),
-"type": "Function",
-"x": 0.0,
-"y": 0.0,
-"z": 0.0
-},
-"258": {
-"_function": ExtResource("3_xwsvl"),
-"auto_connect": true,
-"gui_position": Vector2(3420, -1580),
-"type": "Function",
-"x": 0.0,
-"y": 0.0,
-"z": 0.0
-},
-"259": {
-"gui_position": Vector2(4020, -1180),
-"type": "Multiply"
-},
-"260": {
-"gui_position": Vector2(4260, -1220),
-"type": "Add"
-},
-"261": {
-"gui_position": Vector2(4040, -1360),
-"type": "Multiply"
-},
-"262": {
-"gui_position": Vector2(3440, -1040),
-"max": 1.0,
-"min": -1.0,
-"type": "Clamp"
-},
-"263": {
-"gui_position": Vector2(3600, -1580),
-"max": 1.0,
-"min": -1.0,
-"type": "Clamp"
-},
-"264": {
-"curve": SubResource("Curve_83pe2"),
-"gui_position": Vector2(2960, -1220),
-"type": "Curve"
-},
-"268": {
-"auto_connect": true,
-"gui_position": Vector2(2680, -1260),
-"type": "Distance2D",
-"x0": 0.0,
-"x1": 0.0,
-"y0": 0.0,
-"y1": 0.0
-},
-"272": {
-"fraction_period": 10.0,
-"gui_position": Vector2(3000, -1040),
-"max_value": 1.0,
-"min_value": -1.0,
-"mode": 0,
-"type": "SdfPreview"
-},
-"273": {
-"b": -1.0,
-"gui_position": Vector2(3160, -1360),
-"type": "Multiply"
-},
-"274": {
-"fraction_period": 10.0,
-"gui_position": Vector2(3340, -1240),
-"max_value": 1.0,
-"min_value": -1.0,
-"mode": 0,
-"type": "SdfPreview"
-},
-"275": {
-"b": 1.0,
-"gui_position": Vector2(3360, -1360),
-"type": "Add"
-},
-"276": {
-"fraction_period": 10.0,
-"gui_position": Vector2(3600, -1260),
-"max_value": 1.0,
-"min_value": -1.0,
-"mode": 0,
-"type": "SdfPreview"
-},
 "28": {
-"gui_position": Vector2(860, 760),
+"gui_position": Vector2(500, 300),
 "type": "Add"
 },
 "29": {
 "b": 0.1,
-"gui_position": Vector2(640, 760),
+"gui_position": Vector2(280, 300),
 "type": "Multiply"
 },
 "304": {
 "BiomeInner": 0.0,
 "BiomeOuter": 0.0,
-"TransitionDist": 125.0,
+"TransitionDist": 150.0,
 "TransitionWidth": 50.0,
 "_function": ExtResource("3_xdgt3"),
 "auto_connect": true,
-"gui_position": Vector2(540, 1280),
+"gui_position": Vector2(180, 820),
 "type": "Function",
 "x": 0.0,
-"z": 0.0
-},
-"305": {
-"_function": ExtResource("2_xwsvl"),
-"auto_connect": true,
-"gui_position": Vector2(120, 1340),
-"type": "Function",
-"x": 0.0,
-"y": 0.0,
 "z": 0.0
 },
 "306": {
-"gui_position": Vector2(300, 1340),
+"gui_position": Vector2(-60, 880),
 "max": 1.0,
 "min": -1.0,
 "type": "Clamp"
@@ -274,14 +170,14 @@ graph_data = {
 "307": {
 "_function": ExtResource("3_xwsvl"),
 "auto_connect": true,
-"gui_position": Vector2(120, 1640),
+"gui_position": Vector2(-240, 1180),
 "type": "Function",
 "x": 0.0,
 "y": 0.0,
 "z": 0.0
 },
 "308": {
-"gui_position": Vector2(300, 1640),
+"gui_position": Vector2(-60, 1180),
 "max": 1.0,
 "min": -1.0,
 "type": "Clamp"
@@ -289,17 +185,17 @@ graph_data = {
 "309": {
 "BiomeInner": 0.0,
 "BiomeOuter": 0.0,
-"TransitionDist": 400.0,
+"TransitionDist": 500.0,
 "TransitionWidth": 50.0,
 "_function": ExtResource("3_xdgt3"),
 "auto_connect": true,
-"gui_position": Vector2(540, 1580),
+"gui_position": Vector2(180, 1120),
 "type": "Function",
 "x": 0.0,
 "z": 0.0
 },
 "313": {
-"gui_position": Vector2(300, 1940),
+"gui_position": Vector2(-60, 1480),
 "max": 1.0,
 "min": -1.0,
 "type": "Clamp"
@@ -307,36 +203,30 @@ graph_data = {
 "314": {
 "_function": ExtResource("1_xdgt3"),
 "auto_connect": true,
-"gui_position": Vector2(120, 1940),
+"gui_position": Vector2(-240, 1480),
 "type": "Function",
 "x": 0.0,
 "y": 0.0,
 "z": 0.0
 },
-"315": {
-"gui_position": Vector2(559.64844, 1047.6774),
-"max": 1.0,
-"min": -1.0,
-"type": "Clamp"
-},
-"316": {
-"_function": ExtResource("3_xwsvl"),
+"337": {
+"_function": ExtResource("2_xwsvl"),
 "auto_connect": true,
-"gui_position": Vector2(379.64847, 1047.6774),
+"gui_position": Vector2(-240, 880),
 "type": "Function",
 "x": 0.0,
 "y": 0.0,
 "z": 0.0
 },
 "37": {
-"gui_position": Vector2(20, 640),
+"gui_position": Vector2(-340, 180),
 "text": "clear area around home base
 ",
 "type": "Comment"
 },
 "4": {
 "auto_connect": true,
-"gui_position": Vector2(1100, 760),
+"gui_position": Vector2(740, 300),
 "type": "OutputSDF"
 }
 },

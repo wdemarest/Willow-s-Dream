@@ -191,9 +191,10 @@ func _physics_process(delta: float) -> void:
 		var distToReelThisFrame : float = max(distToHook * 3, 100) * delta;
 		
 		if(distToHook < minDistBeforeSnap or distToReelThisFrame > distToHook):
-			distToReelThisFrame = distToHook
+			hook.global_position = $RopeConnect.global_position
 		
 		var dirToRopeConnect : Vector3 = ($RopeConnect.global_position - hook.position).normalized();
+		
 		hook.global_position += dirToRopeConnect * distToReelThisFrame;
 		
 	

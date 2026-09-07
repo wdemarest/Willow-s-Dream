@@ -1,0 +1,322 @@
+[gd_resource type="VoxelGraphFunction" format=3 uid="uid://c4yr3tunmy3ax"]
+
+[sub_resource type="ZN_FastNoiseLite" id="ZN_FastNoiseLite_posty"]
+period = 32.0001
+fractal_octaves = 1
+
+[sub_resource type="ZN_FastNoiseLite" id="ZN_FastNoiseLite_8wtj6"]
+seed = 1
+period = 64.0001
+fractal_octaves = 1
+
+[sub_resource type="ZN_FastNoiseLite" id="ZN_FastNoiseLite_ng5iu"]
+period = 32.0001
+fractal_octaves = 1
+
+[sub_resource type="Curve" id="Curve_ng5iu"]
+_limits = [-20.0, 20.0, -30.0, 1.0]
+_data = [Vector2(-14.465782, 20), 0.0, -1.5212508, 0, 1, Vector2(-0.004, -2), 0.0, 0.0, 0, 0, Vector2(1, 20), 21.912352, 0.0, 1, 0]
+point_count = 3
+
+[sub_resource type="ZN_FastNoiseLite" id="ZN_FastNoiseLite_0ufr3"]
+period = 32.0001
+fractal_octaves = 1
+
+[sub_resource type="ZN_FastNoiseLite" id="ZN_FastNoiseLite_l2k3b"]
+period = 32.0001
+fractal_octaves = 1
+
+[sub_resource type="Curve" id="Curve_0ufr3"]
+_limits = [-2.0, 1.0, -5.0, 5.0]
+_data = [Vector2(-3, 1), 0.0, -0.6666666, 0, 1, Vector2(0, -1), 0.0, 0.0, 0, 0, Vector2(3, 1), 0.6666666, 0.0, 1, 0]
+point_count = 3
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_yv5o4"]
+
+[sub_resource type="ZN_FastNoiseLite" id="ZN_FastNoiseLite_pfyc7"]
+period = 32.0001
+fractal_octaves = 1
+
+[resource]
+graph_data = {
+"connections": [[32, 0, 54, 0], [32, 0, 43, 0], [33, 0, 36, 0], [35, 0, 41, 0], [36, 0, 69, 0], [36, 0, 39, 0], [38, 0, 32, 0], [40, 0, 38, 0], [41, 0, 42, 1], [42, 0, 95, 0], [44, 0, 47, 0], [44, 0, 79, 0], [46, 0, 49, 0], [47, 0, 51, 0], [48, 0, 46, 0], [49, 0, 52, 1], [50, 0, 44, 0], [52, 0, 60, 0], [53, 0, 42, 0], [54, 0, 35, 1], [54, 0, 55, 0], [56, 0, 58, 0], [57, 0, 59, 0], [58, 0, 57, 0], [59, 0, 61, 0], [60, 0, 53, 0], [61, 0, 62, 0], [62, 0, 60, 1], [64, 0, 40, 0], [65, 0, 76, 0], [66, 0, 64, 1], [69, 0, 35, 0], [72, 0, 48, 0], [76, 0, 66, 0], [79, 0, 52, 0], [39, 0, 34, 0], [80, 0, 88, 0], [81, 0, 87, 0], [82, 0, 81, 0], [83, 0, 80, 0], [85, 0, 82, 0], [88, 0, 89, 0], [89, 0, 84, 0], [95, 0, 63, 0]],
+"nodes": {
+"32": {
+"b": 6.0,
+"gui_position": Vector2(-460, 940),
+"type": "Subtract"
+},
+"33": {
+"gui_position": Vector2(-820, 800),
+"type": "InputY"
+},
+"34": {
+"b": 0.0,
+"gui_position": Vector2(-260, 640),
+"type": "Multiply"
+},
+"35": {
+"gui_position": Vector2(-80, 900),
+"type": "Add"
+},
+"36": {
+"b": 10.0,
+"gui_position": Vector2(-640, 800),
+"type": "Add"
+},
+"38": {
+"b": 16.0,
+"gui_position": Vector2(-640, 940),
+"type": "Multiply"
+},
+"39": {
+"gui_position": Vector2(-440, 640),
+"p": 2.0,
+"type": "Pow"
+},
+"40": {
+"gui_position": Vector2(-820, 940),
+"p": 2.0,
+"type": "Pow"
+},
+"41": {
+"gui_position": Vector2(320, 840),
+"max": 0.1,
+"min": -1.0,
+"type": "Clamp"
+},
+"42": {
+"gui_position": Vector2(620, 800),
+"type": "Add"
+},
+"43": {
+"fraction_period": 10.0,
+"gui_position": Vector2(-300, 1120),
+"max_value": 1.0,
+"min_value": -1.0,
+"mode": 0,
+"type": "SdfPreview"
+},
+"44": {
+"b": 0.0,
+"gui_position": Vector2(-700, -40),
+"type": "Add"
+},
+"45": {
+"auto_connect": true,
+"gui_position": Vector2(-1120, -20),
+"noise": SubResource("ZN_FastNoiseLite_posty"),
+"type": "FastNoise2D",
+"x": 0.0,
+"y": 0.0
+},
+"46": {
+"b": 16.0,
+"gui_position": Vector2(-500, 100),
+"type": "Multiply"
+},
+"47": {
+"gui_position": Vector2(-520, -240),
+"p": 2.0,
+"type": "Pow"
+},
+"48": {
+"gui_position": Vector2(-680, 100),
+"p": 2.0,
+"type": "Pow"
+},
+"49": {
+"b": 0.2,
+"gui_position": Vector2(-320, 100),
+"type": "Subtract"
+},
+"50": {
+"gui_position": Vector2(-880, -40),
+"type": "InputY"
+},
+"51": {
+"b": 0.3,
+"gui_position": Vector2(-320, -220),
+"type": "Multiply"
+},
+"52": {
+"gui_position": Vector2(-140, 60),
+"type": "Add"
+},
+"53": {
+"gui_position": Vector2(280, 300),
+"max": 0.1,
+"min": -1.0,
+"type": "Clamp"
+},
+"54": {
+"b": -1.0,
+"gui_position": Vector2(-300, 940),
+"type": "Multiply"
+},
+"55": {
+"fraction_period": 10.0,
+"gui_position": Vector2(20, 1100),
+"max_value": 1.0,
+"min_value": -1.0,
+"mode": 0,
+"type": "SdfPreview"
+},
+"56": {
+"auto_connect": true,
+"gui_position": Vector2(-1040, 360),
+"noise": SubResource("ZN_FastNoiseLite_8wtj6"),
+"type": "FastNoise2D",
+"x": 0.0,
+"y": 0.0
+},
+"57": {
+"b": 16.0,
+"gui_position": Vector2(-660, 360),
+"type": "Multiply"
+},
+"58": {
+"gui_position": Vector2(-840, 360),
+"p": 2.0,
+"type": "Pow"
+},
+"59": {
+"b": 2.0,
+"gui_position": Vector2(-480, 360),
+"type": "Subtract"
+},
+"60": {
+"gui_position": Vector2(60, 300),
+"type": "Add"
+},
+"61": {
+"b": -1.0,
+"gui_position": Vector2(-280, 360),
+"type": "Multiply"
+},
+"62": {
+"gui_position": Vector2(-140, 360),
+"max": 2.0,
+"min": 0.0,
+"type": "Clamp"
+},
+"63": {
+"auto_connect": true,
+"gui_position": Vector2(1260, 1440),
+"type": "OutputSDF"
+},
+"64": {
+"auto_connect": true,
+"gui_position": Vector2(-1080, 940),
+"noise": SubResource("ZN_FastNoiseLite_ng5iu"),
+"type": "FastNoise3D",
+"x": 0.0,
+"z": 0.0
+},
+"65": {
+"gui_position": Vector2(-1640, 960),
+"type": "InputY"
+},
+"66": {
+"b": 1.0,
+"gui_position": Vector2(-1340, 960),
+"type": "Multiply"
+},
+"69": {
+"curve": SubResource("Curve_ng5iu"),
+"gui_position": Vector2(-460, 800),
+"type": "Curve"
+},
+"71": {
+"auto_connect": true,
+"gui_position": Vector2(-1120, 780),
+"noise": SubResource("ZN_FastNoiseLite_0ufr3"),
+"type": "FastNoise2D",
+"x": 0.0,
+"y": 0.0
+},
+"72": {
+"auto_connect": true,
+"gui_position": Vector2(-1100, 100),
+"noise": SubResource("ZN_FastNoiseLite_l2k3b"),
+"type": "FastNoise3D",
+"x": 0.0,
+"y": 0.0,
+"z": 0.0
+},
+"76": {
+"b": -10.0,
+"gui_position": Vector2(-1520, 960),
+"type": "Subtract"
+},
+"79": {
+"curve": SubResource("Curve_0ufr3"),
+"gui_position": Vector2(-440, -40),
+"type": "Curve"
+},
+"80": {
+"b": 0.0,
+"gui_position": Vector2(-2366.1926, -118.970856),
+"type": "Add"
+},
+"81": {
+"b": 16.0,
+"gui_position": Vector2(-2166.1926, 21.029144),
+"type": "Multiply"
+},
+"82": {
+"gui_position": Vector2(-2346.1926, 21.029144),
+"p": 2.0,
+"type": "Pow"
+},
+"83": {
+"gui_position": Vector2(-2546.1926, -118.970856),
+"type": "InputY"
+},
+"84": {
+"b": 0.0,
+"gui_position": Vector2(-1806.1926, -18.970856),
+"type": "Add"
+},
+"85": {
+"auto_connect": true,
+"gui_position": Vector2(-2766.1926, 21.029144),
+"noise": SubResource("ZN_FastNoiseLite_pfyc7"),
+"type": "FastNoise3D",
+"x": 0.0,
+"y": 0.0,
+"z": 0.0
+},
+"87": {
+"b": 1.0,
+"gui_position": Vector2(-1986.1926, 21.029144),
+"type": "Subtract"
+},
+"88": {
+"gui_position": Vector2(-2200, -140),
+"p": 2.0,
+"type": "Pow"
+},
+"89": {
+"b": 0.3,
+"gui_position": Vector2(-2000, -120),
+"type": "Multiply"
+},
+"95": {
+"b": 0.0,
+"gui_position": Vector2(920, 1440),
+"type": "Add"
+},
+"98": {
+"auto_connect": true,
+"gui_position": Vector2(-291.76678, 1568.2465),
+"noise": SubResource("FastNoiseLite_yv5o4"),
+"type": "Noise2D",
+"x": 0.0,
+"y": 0.0
+}
+},
+"version": 2
+}
+input_definitions = [["x", "InputX", 0], ["y", "InputY", 0], ["z", "InputZ", 0]]
+output_definitions = [["sdf", "OutputSDF", 0]]

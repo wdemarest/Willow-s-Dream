@@ -75,7 +75,7 @@ omni_range = 50.0
 script = ExtResource("1_1mm2r")
 
 [node name="VoxelViewer" type="VoxelViewer" parent="OmniLight3D" unique_id=663267427]
-view_distance = 16
+view_distance = 0
 
 [node name="FogGlow" type="OmniLight3D" parent="." unique_id=942314801]
 light_color = Color(1, 0.7607843, 0, 1)
