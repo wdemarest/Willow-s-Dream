@@ -1,0 +1,104 @@
+[gd_resource type="VoxelGraphFunction" format=3 uid="uid://mc76k7lcsmct"]
+
+[ext_resource type="FastNoiseLite" uid="uid://ce4xvlb3vppen" path="res://generation/NoiseDefault0.tres" id="1_vq3u2"]
+
+[sub_resource type="Curve" id="Curve_vq3u2"]
+_limits = [-1.5, 1.5, -225.0, 225.0]
+_data = [Vector2(-225, -1.5), 0.0, 0.00029050786, 0, 0, Vector2(0, 0.25), 0.0, 0.0, 0, 0, Vector2(225, -1.5), 5.162842e-05, 0.0, 0, 0]
+point_count = 3
+
+[sub_resource type="Curve" id="Curve_qwfc7"]
+_limits = [-1.5, 1.5, -225.0, 225.0]
+_data = [Vector2(-225, -1.5), 0.0, 0.00029050786, 0, 0, Vector2(0, 0.5), 0.0, 0.0, 0, 0, Vector2(225, -1.5), 5.162842e-05, 0.0, 0, 0]
+point_count = 3
+
+[resource]
+graph_data = {
+"connections": [[33, 0, 34, 1], [1, 0, 3, 0], [34, 0, 37, 0], [2, 0, 4, 0], [35, 0, 33, 0], [3, 0, 7, 0], [31, 0, 32, 0], [32, 0, 1, 1], [36, 0, 39, 0], [39, 0, 37, 1], [4, 0, 3, 1]],
+"nodes": {
+"1": {
+"auto_connect": true,
+"gui_position": Vector2(540, 80),
+"name": &"CustomNoiseDefault0",
+"noise": ExtResource("1_vq3u2"),
+"type": "Noise3D",
+"x": 0.0,
+"z": 0.0
+},
+"2": {
+"gui_position": Vector2(500, 500),
+"type": "InputY"
+},
+"3": {
+"gui_position": Vector2(1100, 420),
+"type": "Add"
+},
+"31": {
+"gui_position": Vector2(203.8097, 113.227615),
+"type": "InputY"
+},
+"32": {
+"b": 2.0,
+"gui_position": Vector2(320, 100),
+"type": "Multiply"
+},
+"33": {
+"b": 0.25,
+"gui_position": Vector2(-680, 300),
+"type": "Multiply"
+},
+"34": {
+"auto_connect": true,
+"gui_position": Vector2(-420, 300),
+"name": &"CustomNoiseDefault0",
+"noise": ExtResource("1_vq3u2"),
+"type": "Noise3D",
+"x": 0.0,
+"z": 0.0
+},
+"35": {
+"gui_position": Vector2(-820, 300),
+"type": "InputY"
+},
+"36": {
+"gui_position": Vector2(-680, 580),
+"type": "InputY"
+},
+"37": {
+"gui_position": Vector2(-80, 500),
+"type": "Add"
+},
+"38": {
+"gui_position": Vector2(-640, 460),
+"gui_size": Vector2(195.57953, 84.336914),
+"text": "density by height
+",
+"type": "Comment"
+},
+"39": {
+"curve": SubResource("Curve_vq3u2"),
+"gui_position": Vector2(-560, 580),
+"type": "Curve"
+},
+"4": {
+"curve": SubResource("Curve_qwfc7"),
+"gui_position": Vector2(620, 500),
+"type": "Curve"
+},
+"6": {
+"gui_position": Vector2(540, 380),
+"gui_size": Vector2(195.57953, 84.336914),
+"text": "density by height
+",
+"type": "Comment"
+},
+"7": {
+"auto_connect": true,
+"gui_position": Vector2(1340, 420),
+"type": "OutputSDF"
+}
+},
+"version": 2
+}
+input_definitions = [["x", "InputX", 0], ["y", "InputY", 0], ["z", "InputZ", 0]]
+output_definitions = [["sdf", "OutputSDF", 0]]

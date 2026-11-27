@@ -210,7 +210,6 @@ func _physics_process(delta: float) -> void:
 			voxel_tool.mode = VoxelTool.MODE_REMOVE
 			
 			voxel_tool.do_sphere($"../Hook".global_position, 3.0)
-			print("DIGGING");
 			
 			hookNoLongerOut()
 	
@@ -281,13 +280,21 @@ func _physics_process(delta: float) -> void:
 	
 	var piercing_lights = get_tree().get_nodes_in_group("piercing_lights")
 	
+	#print(piercing_lights)
+	#print("========================================")
+	
 	var piercing_light_pos_array : Array[Vector3] = [];
 	
 	for i in piercing_lights:
 		piercing_light_pos_array.append(i.global_position)
+		#if i.name == "PlayerLight":
+			#print(i.name, ": ", i.global_position)
+		
+	#print(global_position);
 	
 	$"../VoxelTerrain".material_override.set_shader_parameter("light_positions", piercing_light_pos_array);
 	
+	#print(global_position)
 
 
 func updateTerrainScale():

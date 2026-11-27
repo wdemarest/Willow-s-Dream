@@ -2,8 +2,10 @@
 
 [ext_resource type="VoxelGraphFunction" uid="uid://vpithcv8r3c0" path="res://generation/BiomeTwists.tres" id="1_xdgt3"]
 [ext_resource type="VoxelGraphFunction" uid="uid://dkhnheo1yhaje" path="res://generation/BiomeTutorial.tres" id="2_xwsvl"]
-[ext_resource type="VoxelGraphFunction" uid="uid://bcsubpk46xgbq" path="res://generation/SelectorByHorizDist.tres" id="3_xdgt3"]
+[ext_resource type="VoxelGraphFunction" uid="uid://bcsubpk46xgbq" path="res://generation/SelectorByHorizDist.tres" id="3_usiad"]
+[ext_resource type="VoxelGraphFunction" uid="uid://bb5evvnesag8u" path="res://generation/SelectorCrashsite.tres" id="3_xdgt3"]
 [ext_resource type="VoxelGraphFunction" uid="uid://kr6n4oq4idit" path="res://generation/BiomeDefault.tres" id="3_xwsvl"]
+[ext_resource type="VoxelGraphFunction" uid="uid://mc76k7lcsmct" path="res://generation/BiomeStalag.tres" id="5_hax0e"]
 
 [sub_resource type="ZN_FastNoiseLite" id="ZN_FastNoiseLite_tgl6r"]
 seed = 1000
@@ -23,7 +25,7 @@ point_count = 4
 
 [resource]
 graph_data = {
-"connections": [[126, 0, 131, 0], [304, 0, 28, 1], [128, 0, 129, 0], [314, 0, 313, 0], [129, 0, 130, 0], [141, 0, 137, 0], [13, 0, 14, 4], [130, 0, 131, 1], [131, 0, 144, 0], [132, 0, 133, 0], [133, 0, 134, 0], [134, 0, 135, 0], [135, 0, 139, 1], [136, 0, 141, 0], [137, 0, 138, 0], [337, 0, 306, 0], [138, 0, 139, 0], [139, 0, 145, 0], [14, 0, 17, 1], [17, 0, 22, 0], [145, 0, 144, 1], [18, 0, 14, 3], [19, 0, 14, 5], [349, 0, 348, 0], [22, 0, 29, 0], [347, 0, 4, 0], [28, 0, 347, 0], [29, 0, 28, 0], [307, 0, 308, 0], [308, 0, 309, 2], [313, 0, 309, 3], [309, 0, 304, 3], [306, 0, 304, 2], [348, 0, 347, 1]],
+"connections": [[126, 0, 131, 0], [128, 0, 129, 0], [378, 0, 28, 1], [314, 0, 313, 0], [129, 0, 130, 0], [141, 0, 137, 0], [13, 0, 14, 4], [130, 0, 131, 1], [131, 0, 144, 0], [132, 0, 133, 0], [133, 0, 134, 0], [134, 0, 135, 0], [376, 0, 378, 3], [135, 0, 139, 1], [137, 0, 138, 0], [337, 0, 306, 0], [138, 0, 139, 0], [139, 0, 145, 0], [14, 0, 17, 1], [17, 0, 22, 0], [145, 0, 144, 1], [18, 0, 14, 3], [19, 0, 14, 5], [349, 0, 348, 0], [22, 0, 29, 0], [347, 0, 4, 0], [28, 0, 347, 0], [28, 0, 373, 0], [29, 0, 28, 0], [370, 0, 141, 0], [306, 0, 378, 2], [307, 0, 308, 0], [308, 0, 376, 2], [313, 0, 376, 3], [348, 0, 347, 1]],
 "nodes": {
 "126": {
 "auto_connect": true,
@@ -85,10 +87,6 @@ graph_data = {
 "b": 4.0,
 "gui_position": Vector2(-1880, 280),
 "type": "Subtract"
-},
-"136": {
-"gui_position": Vector2(-2440, 140),
-"type": "InputY"
 },
 "137": {
 "gui_position": Vector2(-2060, 140),
@@ -154,18 +152,6 @@ graph_data = {
 "gui_position": Vector2(360, 320),
 "type": "Multiply"
 },
-"304": {
-"BiomeInner": 0.0,
-"BiomeOuter": 0.0,
-"TransitionDist": 150.0,
-"TransitionWidth": 50.0,
-"_function": ExtResource("3_xdgt3"),
-"auto_connect": true,
-"gui_position": Vector2(180, 820),
-"type": "Function",
-"x": 0.0,
-"z": 0.0
-},
 "306": {
 "gui_position": Vector2(-60, 880),
 "max": 1.0,
@@ -186,18 +172,6 @@ graph_data = {
 "max": 1.0,
 "min": -1.0,
 "type": "Clamp"
-},
-"309": {
-"BiomeInner": 0.0,
-"BiomeOuter": 0.0,
-"TransitionDist": 400.0,
-"TransitionWidth": 50.0,
-"_function": ExtResource("3_xdgt3"),
-"auto_connect": true,
-"gui_position": Vector2(180, 1120),
-"type": "Function",
-"x": 0.0,
-"z": 0.0
 },
 "313": {
 "gui_position": Vector2(-60, 1480),
@@ -229,11 +203,11 @@ graph_data = {
 },
 "348": {
 "curve": SubResource("Curve_xdgt3"),
-"gui_position": Vector2(720, 520),
+"gui_position": Vector2(780, 540),
 "type": "Curve"
 },
 "349": {
-"gui_position": Vector2(640, 520),
+"gui_position": Vector2(700, 540),
 "type": "InputY"
 },
 "37": {
@@ -241,6 +215,52 @@ graph_data = {
 "text": "clear area around home base
 ",
 "type": "Comment"
+},
+"370": {
+"gui_position": Vector2(-2420, 140),
+"type": "InputY"
+},
+"372": {
+"_function": ExtResource("5_hax0e"),
+"auto_connect": true,
+"gui_position": Vector2(-440, 1060),
+"type": "Function",
+"x": 0.0,
+"y": 0.0,
+"z": 0.0
+},
+"373": {
+"fraction_period": 10.0,
+"gui_position": Vector2(880, 100),
+"max_value": 1.0,
+"min_value": -1.0,
+"mode": 0,
+"type": "SdfPreview"
+},
+"376": {
+"BiomeInner": 0.0,
+"BiomeOuter": 0.0,
+"TransitionDist": 600.0,
+"TransitionWidth": 50.0,
+"_function": ExtResource("3_usiad"),
+"auto_connect": true,
+"gui_position": Vector2(140, 1120),
+"type": "Function",
+"x": 0.0,
+"z": 0.0
+},
+"378": {
+"BiomeInner": 0.0,
+"BiomeOuter": 0.0,
+"CrashsiteLength": 175.0,
+"CrashsiteWidth": 60.0,
+"TransitionWidth": 30.0,
+"_function": ExtResource("3_xdgt3"),
+"auto_connect": true,
+"gui_position": Vector2(140, 820),
+"type": "Function",
+"x": 0.0,
+"z": 0.0
 },
 "4": {
 "auto_connect": true,

@@ -1,0 +1,197 @@
+[gd_resource type="VoxelGraphFunction" format=3 uid="uid://bb5evvnesag8u"]
+
+[sub_resource type="Curve" id="Curve_gpcts"]
+_limits = [0.0, 1.0, -1.0, 1.0]
+_data = [Vector2(-1, 0), 0.0, 0.5, 0, 1, Vector2(1, 1), 0.5, 0.0, 1, 0]
+point_count = 2
+
+[sub_resource type="Curve" id="Curve_xx72t"]
+_limits = [0.0, 1.0, -1.0, 1.0]
+_data = [Vector2(-1, 0), 0.0, 0.5, 0, 1, Vector2(1, 1), 0.5, 0.0, 1, 0]
+point_count = 2
+
+[resource]
+graph_data = {
+"connections": [[10, 0, 12, 0], [10, 0, 11, 0], [10, 0, 19, 0], [19, 0, 20, 0], [19, 0, 9, 1], [11, 0, 16, 0], [11, 0, 17, 0], [17, 0, 7, 0], [17, 0, 18, 0], [21, 0, 9, 0], [22, 0, 7, 1], [23, 0, 24, 0], [25, 0, 4, 1], [27, 0, 10, 1], [29, 0, 43, 0], [30, 0, 35, 1], [35, 0, 33, 0], [35, 0, 42, 0], [4, 0, 15, 0], [4, 0, 42, 1], [42, 0, 10, 0], [43, 0, 54, 0], [45, 0, 4, 0], [52, 0, 53, 0], [53, 0, 54, 1], [54, 0, 35, 0], [7, 0, 8, 1], [8, 0, 23, 0], [9, 0, 8, 0]],
+"nodes": {
+"10": {
+"gui_position": Vector2(-880, 320),
+"type": "Divide"
+},
+"11": {
+"b": -1.0,
+"gui_position": Vector2(160, 460),
+"type": "Multiply"
+},
+"12": {
+"fraction_period": 1000.0,
+"gui_position": Vector2(-660, 80),
+"max_value": 1.0,
+"min_value": -1.0,
+"mode": 0,
+"type": "SdfPreview"
+},
+"15": {
+"fraction_period": 1000.0,
+"gui_position": Vector2(-1560, 40),
+"max_value": 1.0,
+"min_value": -1.0,
+"mode": 0,
+"type": "SdfPreview"
+},
+"16": {
+"fraction_period": 1000.0,
+"gui_position": Vector2(280, 620),
+"max_value": 1.0,
+"min_value": -1.0,
+"mode": 0,
+"type": "SdfPreview"
+},
+"17": {
+"curve": SubResource("Curve_xx72t"),
+"gui_position": Vector2(420, 460),
+"type": "Curve"
+},
+"18": {
+"fraction_period": 1000.0,
+"gui_position": Vector2(540, 620),
+"max_value": 1.0,
+"min_value": -1.0,
+"mode": 0,
+"type": "SdfPreview"
+},
+"19": {
+"curve": SubResource("Curve_gpcts"),
+"gui_position": Vector2(420, 320),
+"type": "Curve"
+},
+"20": {
+"fraction_period": 1000.0,
+"gui_position": Vector2(540, 120),
+"max_value": 1.0,
+"min_value": -1.0,
+"mode": 0,
+"type": "SdfPreview"
+},
+"21": {
+"gui_position": Vector2(560, -220),
+"name": &"BiomeOuter",
+"type": "CustomInput"
+},
+"22": {
+"gui_position": Vector2(580, 1080),
+"name": &"BiomeInner",
+"type": "CustomInput"
+},
+"23": {
+"gui_position": Vector2(1360, 360),
+"max": 1.0,
+"min": -1.0,
+"type": "Clamp"
+},
+"24": {
+"auto_connect": true,
+"gui_position": Vector2(1600, 360),
+"type": "OutputSDF"
+},
+"25": {
+"gui_position": Vector2(-1960, 560),
+"name": &"CrashsiteLength",
+"type": "CustomInput"
+},
+"27": {
+"gui_position": Vector2(-1140, 580),
+"name": &"TransitionWidth",
+"type": "CustomInput"
+},
+"29": {
+"gui_position": Vector2(-2200, -540),
+"type": "InputX"
+},
+"30": {
+"gui_position": Vector2(-1880, -260),
+"name": &"CrashsiteWidth",
+"type": "CustomInput"
+},
+"33": {
+"fraction_period": 1000.0,
+"gui_position": Vector2(-1360, -760),
+"max_value": 1.0,
+"min_value": -1.0,
+"mode": 0,
+"type": "SdfPreview"
+},
+"35": {
+"gui_position": Vector2(-1580, -540),
+"type": "Subtract"
+},
+"4": {
+"gui_position": Vector2(-1700, 280),
+"type": "Subtract"
+},
+"42": {
+"gui_position": Vector2(-1200, 120),
+"type": "Max"
+},
+"43": {
+"gui_position": Vector2(-2040, -540),
+"type": "Abs"
+},
+"45": {
+"gui_position": Vector2(-1940, 280),
+"type": "InputZ"
+},
+"5": {
+"gui_position": Vector2(-1960, 640),
+"gui_size": Vector2(143.80219, 62.526993),
+"text": "how far out biome starts",
+"type": "Comment"
+},
+"51": {
+"gui_position": Vector2(-2020, 180),
+"gui_size": Vector2(298.8827, 43.562256),
+"text": "Extend forward out to CrashsiteLength",
+"type": "Comment"
+},
+"52": {
+"gui_position": Vector2(-2200, -440),
+"type": "InputZ"
+},
+"53": {
+"b": -1.0,
+"gui_position": Vector2(-2060, -440),
+"type": "Multiply"
+},
+"54": {
+"gui_position": Vector2(-1800, -540),
+"type": "Max"
+},
+"55": {
+"gui_position": Vector2(-2200, -660),
+"gui_size": Vector2(298.8827, 43.562256),
+"text": "Extend sideways and backward out to CrashsiteWidth",
+"type": "Comment"
+},
+"6": {
+"gui_position": Vector2(-1140, 660),
+"gui_size": Vector2(106.6051, 62.862427),
+"text": "transition zone width",
+"type": "Comment"
+},
+"7": {
+"gui_position": Vector2(880, 460),
+"type": "Multiply"
+},
+"8": {
+"gui_position": Vector2(1160, 360),
+"type": "Add"
+},
+"9": {
+"gui_position": Vector2(880, 280),
+"type": "Multiply"
+}
+},
+"version": 2
+}
+input_definitions = [["x", "InputX", 0], ["z", "InputZ", 0], ["BiomeInner", "CustomInput", 0], ["BiomeOuter", "CustomInput", 0], ["CrashsiteLength", "CustomInput", 0], ["CrashsiteWidth", "CustomInput", 0], ["TransitionWidth", "CustomInput", 0]]
+output_definitions = [["sdf", "OutputSDF", 0]]

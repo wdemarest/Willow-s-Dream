@@ -1,0 +1,726 @@
+[gd_resource type="VoxelGeneratorGraph" format=3 uid="uid://chkpwrib7cb6x"]
+
+[sub_resource type="Curve" id="Curve_apo04"]
+_limits = [0.0, 1.0, 0.0, 3.0]
+_data = [Vector2(1, 0), 0.0, 0.0, 1, 0, Vector2(1.001, 1), 0.0, 0.0, 0, 0, Vector2(2, 1), 0.0, 0.0, 0, 0, Vector2(2.01, 0), 0.0, 0.0, 0, 0]
+point_count = 4
+
+[sub_resource type="Curve" id="Curve_kn8qi"]
+_limits = [0.0, 1.0, 0.0, 3.0]
+_data = [Vector2(1, 0), 0.0, 0.0, 1, 0, Vector2(1.001, 1), 0.0, 0.0, 0, 0, Vector2(2, 1), 0.0, 0.0, 0, 0, Vector2(2.01, 0), 0.0, 0.0, 0, 0]
+point_count = 4
+
+[sub_resource type="Curve" id="Curve_ksfuo"]
+_limits = [0.0, 1.0, 0.0, 3.0]
+_data = [Vector2(1, 0), 0.0, 0.0, 1, 0, Vector2(1.001, 1), 0.0, 0.0, 0, 0, Vector2(2, 1), 0.0, 0.0, 0, 0, Vector2(2.01, 0), 0.0, 0.0, 0, 0]
+point_count = 4
+
+[sub_resource type="Curve" id="Curve_ivkga"]
+_limits = [0.0, 1.0, 0.0, 3.0]
+_data = [Vector2(1, 0), 0.0, 0.0, 1, 0, Vector2(1.001, 1), 0.0, 0.0, 0, 0, Vector2(2, 1), 0.0, 0.0, 0, 0, Vector2(2.01, 0), 0.0, 0.0, 0, 0]
+point_count = 4
+
+[sub_resource type="Curve" id="Curve_aiklr"]
+_limits = [0.0, 1.0, 0.0, 3.0]
+_data = [Vector2(1, 0), 0.0, 0.0, 1, 0, Vector2(1.001, 1), 0.0, 0.0, 0, 0, Vector2(2, 1), 0.0, 0.0, 0, 0, Vector2(2.01, 0), 0.0, 0.0, 0, 0]
+point_count = 4
+
+[sub_resource type="Curve" id="Curve_tigm1"]
+_limits = [0.0, 1.0, 0.0, 3.0]
+_data = [Vector2(1, 0), 0.0, 0.0, 1, 0, Vector2(1.001, 1), 0.0, 0.0, 0, 0, Vector2(2, 1), 0.0, 0.0, 0, 0, Vector2(2.01, 0), 0.0, 0.0, 0, 0]
+point_count = 4
+
+[sub_resource type="Curve" id="Curve_8uwst"]
+_limits = [0.0, 1.0, 0.0, 3.0]
+_data = [Vector2(1, 0), 0.0, 0.0, 1, 0, Vector2(1.001, 1), 0.0, 0.0, 0, 0, Vector2(2, 1), 0.0, 0.0, 0, 0, Vector2(2.01, 0), 0.0, 0.0, 0, 0]
+point_count = 4
+
+[sub_resource type="Curve" id="Curve_8ts8a"]
+_limits = [0.0, 1.0, 0.0, 3.0]
+_data = [Vector2(1, 0), 0.0, 0.0, 1, 0, Vector2(1.001, 1), 0.0, 0.0, 0, 0, Vector2(2, 1), 0.0, 0.0, 0, 0, Vector2(2.01, 0), 0.0, 0.0, 0, 0]
+point_count = 4
+
+[sub_resource type="Curve" id="Curve_6amjy"]
+_limits = [0.0, 1.0, 0.0, 3.0]
+_data = [Vector2(1, 0), 0.0, 0.0, 1, 0, Vector2(1.001, 1), 0.0, 0.0, 0, 0, Vector2(1.999, 1), 0.0, 0.0, 0, 0, Vector2(2, 0), 0.0, 0.0, 0, 0]
+point_count = 4
+
+[sub_resource type="Curve" id="Curve_j6xhd"]
+_limits = [0.0, 1.0, 0.0, 3.0]
+_data = [Vector2(1, 0), 0.0, 0.0, 1, 0, Vector2(1.001, 1), 0.0, 0.0, 0, 0, Vector2(2, 1), 0.0, 0.0, 0, 0, Vector2(2.01, 0), 0.0, 0.0, 0, 0]
+point_count = 4
+
+[sub_resource type="Curve" id="Curve_hmok8"]
+_limits = [0.0, 1.0, 0.0, 3.0]
+_data = [Vector2(1, 0), 0.0, 0.0, 1, 0, Vector2(1.001, 1), 0.0, 0.0, 0, 0, Vector2(2, 1), 0.0, 0.0, 0, 0, Vector2(2.01, 0), 0.0, 0.0, 0, 0]
+point_count = 4
+
+[sub_resource type="Curve" id="Curve_8rwo7"]
+_limits = [0.0, 1.0, 0.0, 3.0]
+_data = [Vector2(1, 0), 0.0, 0.0, 1, 0, Vector2(1.001, 1), 0.0, 0.0, 0, 0, Vector2(2, 1), 0.0, 0.0, 0, 0, Vector2(2.01, 0), 0.0, 0.0, 0, 0]
+point_count = 4
+
+[sub_resource type="Curve" id="Curve_ycy7l"]
+_limits = [0.0, 1.0, 0.0, 3.0]
+_data = [Vector2(1, 0), 0.0, 0.0, 1, 0, Vector2(1.001, 1), 0.0, 0.0, 0, 0, Vector2(2, 1), 0.0, 0.0, 0, 0, Vector2(2.01, 0), 0.0, 0.0, 0, 0]
+point_count = 4
+
+[sub_resource type="Curve" id="Curve_28f4v"]
+_limits = [0.0, 1.0, 0.0, 3.0]
+_data = [Vector2(1, 0), 0.0, 0.0, 1, 0, Vector2(1.001, 1), 0.0, 0.0, 0, 0, Vector2(2, 1), 0.0, 0.0, 0, 0, Vector2(2.01, 0), 0.0, 0.0, 0, 0]
+point_count = 4
+
+[sub_resource type="Curve" id="Curve_kkl0g"]
+_limits = [0.0, 1.0, 0.0, 3.0]
+_data = [Vector2(1, 0), 0.0, 0.0, 1, 0, Vector2(1.001, 1), 0.0, 0.0, 0, 0, Vector2(2, 1), 0.0, 0.0, 0, 0, Vector2(2.01, 0), 0.0, 0.0, 0, 0]
+point_count = 4
+
+[sub_resource type="Curve" id="Curve_scnge"]
+_limits = [0.0, 1.0, 0.0, 3.0]
+_data = [Vector2(1, 0), 0.0, 0.0, 1, 0, Vector2(1.001, 1), 0.0, 0.0, 0, 0, Vector2(2, 1), 0.0, 0.0, 0, 0, Vector2(2.01, 0), 0.0, 0.0, 0, 0]
+point_count = 4
+
+[sub_resource type="Curve" id="Curve_ab0wm"]
+_limits = [0.0, 1.0, 0.0, 3.0]
+_data = [Vector2(1, 0), 0.0, 0.0, 1, 0, Vector2(1.001, 1), 0.0, 0.0, 0, 0, Vector2(2, 1), 0.0, 0.0, 0, 0, Vector2(2.01, 0), 0.0, 0.0, 0, 0]
+point_count = 4
+
+[sub_resource type="Curve" id="Curve_vs58m"]
+_limits = [0.0, 1.0, 0.0, 3.0]
+_data = [Vector2(1, 0), 0.0, 0.0, 1, 0, Vector2(1.001, 1), 0.0, 0.0, 0, 0, Vector2(2, 1), 0.0, 0.0, 0, 0, Vector2(2.01, 0), 0.0, 0.0, 0, 0]
+point_count = 4
+
+[sub_resource type="Curve" id="Curve_i50o2"]
+_limits = [0.0, 1.0, 0.0, 3.0]
+_data = [Vector2(1, 0), 0.0, 0.0, 1, 0, Vector2(1.001, 1), 0.0, 0.0, 0, 0, Vector2(2, 1), 0.0, 0.0, 0, 0, Vector2(2.01, 0), 0.0, 0.0, 0, 0]
+point_count = 4
+
+[sub_resource type="Curve" id="Curve_hb3kh"]
+_limits = [0.0, 1.0, 0.0, 3.0]
+_data = [Vector2(1, 0), 0.0, 0.0, 1, 0, Vector2(1.001, 1), 0.0, 0.0, 0, 0, Vector2(2, 1), 0.0, 0.0, 0, 0, Vector2(2.01, 0), 0.0, 0.0, 0, 0]
+point_count = 4
+
+[sub_resource type="Curve" id="Curve_twvdc"]
+_limits = [0.0, 1.0, 0.0, 3.0]
+_data = [Vector2(1, 0), 0.0, 0.0, 1, 0, Vector2(1.001, 1), 0.0, 0.0, 0, 0, Vector2(2, 1), 0.0, 0.0, 0, 0, Vector2(2.01, 0), 0.0, 0.0, 0, 0]
+point_count = 4
+
+[resource]
+graph_data = {
+"connections": [[164, 0, 165, 0], [100, 0, 101, 0], [101, 0, 111, 0], [102, 0, 103, 0], [103, 0, 105, 0], [104, 0, 112, 0], [105, 0, 114, 0], [106, 0, 112, 1], [107, 0, 108, 0], [108, 0, 113, 0], [109, 0, 102, 0], [139, 0, 11, 1], [11, 0, 135, 0], [11, 0, 4, 0], [110, 0, 100, 0], [111, 0, 106, 0], [112, 0, 97, 1], [113, 0, 104, 1], [114, 0, 104, 0], [115, 0, 107, 0], [116, 0, 102, 1], [116, 0, 115, 1], [116, 0, 100, 1], [117, 0, 133, 0], [118, 0, 119, 0], [119, 0, 129, 0], [120, 0, 121, 0], [121, 0, 123, 0], [122, 0, 130, 0], [123, 0, 132, 0], [124, 0, 130, 1], [125, 0, 126, 0], [126, 0, 131, 0], [127, 0, 120, 0], [128, 0, 118, 0], [129, 0, 124, 0], [130, 0, 98, 1], [131, 0, 122, 1], [132, 0, 122, 0], [133, 0, 125, 0], [134, 0, 120, 1], [134, 0, 133, 1], [134, 0, 118, 1], [135, 0, 141, 0], [138, 0, 135, 1], [140, 0, 141, 1], [143, 0, 151, 0], [144, 0, 145, 0], [145, 0, 156, 0], [146, 0, 147, 0], [147, 0, 149, 0], [148, 0, 157, 0], [149, 0, 159, 0], [150, 0, 157, 1], [151, 0, 152, 0], [152, 0, 153, 0], [153, 0, 158, 0], [154, 0, 146, 0], [155, 0, 144, 0], [156, 0, 150, 0], [157, 0, 142, 0], [158, 0, 148, 1], [159, 0, 148, 0], [160, 0, 146, 1], [160, 0, 151, 1], [160, 0, 144, 1], [161, 0, 177, 0], [162, 0, 163, 0], [163, 0, 173, 0], [165, 0, 167, 0], [166, 0, 174, 0], [167, 0, 176, 0], [168, 0, 174, 1], [169, 0, 170, 0], [170, 0, 175, 0], [171, 0, 164, 0], [172, 0, 162, 0], [173, 0, 168, 0], [174, 0, 179, 1], [175, 0, 166, 1], [176, 0, 166, 0], [177, 0, 169, 0], [178, 0, 164, 1], [178, 0, 177, 1], [178, 0, 162, 1], [179, 0, 198, 0], [180, 0, 195, 0], [181, 0, 182, 0], [182, 0, 192, 0], [183, 0, 184, 0], [184, 0, 186, 0], [185, 0, 196, 0], [186, 0, 194, 0], [187, 0, 196, 1], [188, 0, 189, 0], [189, 0, 193, 0], [190, 0, 183, 0], [191, 0, 181, 0], [192, 0, 187, 0], [193, 0, 185, 1], [194, 0, 185, 0], [195, 0, 188, 0], [196, 0, 198, 1], [197, 0, 183, 1], [197, 0, 195, 1], [197, 0, 181, 1], [198, 0, 74, 0], [55, 0, 56, 0], [56, 0, 57, 0], [57, 0, 76, 0], [59, 0, 6, 0], [6, 0, 7, 0], [60, 0, 67, 0], [65, 0, 55, 0], [66, 0, 73, 1], [67, 0, 68, 0], [68, 0, 69, 0], [69, 0, 66, 0], [7, 0, 8, 0], [70, 0, 6, 1], [70, 0, 55, 1], [70, 0, 67, 1], [72, 0, 73, 0], [73, 0, 96, 0], [74, 0, 11, 0], [76, 0, 72, 1], [77, 0, 72, 0], [78, 0, 87, 0], [79, 0, 80, 0], [8, 0, 77, 0], [80, 0, 92, 0], [81, 0, 82, 1], [81, 0, 87, 1], [81, 0, 79, 1], [82, 0, 83, 0], [83, 0, 85, 0], [84, 0, 93, 0], [85, 0, 95, 0], [86, 0, 93, 1], [87, 0, 88, 0], [88, 0, 89, 0], [89, 0, 94, 0], [90, 0, 82, 0], [91, 0, 79, 0], [92, 0, 86, 0], [93, 0, 96, 1], [94, 0, 84, 1], [95, 0, 84, 0], [96, 0, 97, 0], [97, 0, 98, 0], [98, 0, 179, 0], [99, 0, 115, 0]],
+"nodes": {
+"100": {
+"gui_position": Vector2(-2180, 820),
+"type": "Divide"
+},
+"101": {
+"gui_position": Vector2(-1980, 820),
+"type": "Fract"
+},
+"102": {
+"gui_position": Vector2(-2180, 560),
+"type": "Divide"
+},
+"103": {
+"gui_position": Vector2(-1980, 560),
+"type": "Fract"
+},
+"104": {
+"gui_position": Vector2(-1384.2999, 620),
+"type": "Add"
+},
+"105": {
+"b": 3.0,
+"gui_position": Vector2(-1740, 560),
+"type": "Multiply"
+},
+"106": {
+"curve": SubResource("Curve_apo04"),
+"gui_position": Vector2(-1560, 820),
+"type": "Curve"
+},
+"107": {
+"gui_position": Vector2(-1980, 700),
+"type": "Fract"
+},
+"108": {
+"b": 3.0,
+"gui_position": Vector2(-1740, 700),
+"type": "Multiply"
+},
+"109": {
+"gui_position": Vector2(-2280, 560),
+"type": "InputX"
+},
+"11": {
+"gui_position": Vector2(1340, 1100),
+"type": "Max"
+},
+"110": {
+"gui_position": Vector2(-2280, 820),
+"type": "InputZ"
+},
+"111": {
+"b": 3.0,
+"gui_position": Vector2(-1740, 820),
+"type": "Multiply"
+},
+"112": {
+"gui_position": Vector2(-1180, 740),
+"type": "Add"
+},
+"113": {
+"curve": SubResource("Curve_kn8qi"),
+"gui_position": Vector2(-1560, 700),
+"type": "Curve"
+},
+"114": {
+"curve": SubResource("Curve_ksfuo"),
+"gui_position": Vector2(-1560, 560),
+"type": "Curve"
+},
+"115": {
+"gui_position": Vector2(-2180, 700),
+"type": "Divide"
+},
+"116": {
+"gui_position": Vector2(-2580, 680),
+"type": "Constant",
+"value": 72.0
+},
+"117": {
+"gui_position": Vector2(-2260, 1260),
+"type": "InputY"
+},
+"118": {
+"gui_position": Vector2(-2160, 1380),
+"type": "Divide"
+},
+"119": {
+"gui_position": Vector2(-1960, 1380),
+"type": "Fract"
+},
+"120": {
+"gui_position": Vector2(-2160, 1120),
+"type": "Divide"
+},
+"121": {
+"gui_position": Vector2(-1960, 1120),
+"type": "Fract"
+},
+"122": {
+"gui_position": Vector2(-1360, 1180),
+"type": "Add"
+},
+"123": {
+"b": 3.0,
+"gui_position": Vector2(-1720, 1120),
+"type": "Multiply"
+},
+"124": {
+"curve": SubResource("Curve_ivkga"),
+"gui_position": Vector2(-1544.2998, 1380),
+"type": "Curve"
+},
+"125": {
+"gui_position": Vector2(-1960, 1260),
+"type": "Fract"
+},
+"126": {
+"b": 3.0,
+"gui_position": Vector2(-1720, 1260),
+"type": "Multiply"
+},
+"127": {
+"gui_position": Vector2(-2260, 1120),
+"type": "InputX"
+},
+"128": {
+"gui_position": Vector2(-2260, 1380),
+"type": "InputZ"
+},
+"129": {
+"b": 3.0,
+"gui_position": Vector2(-1720, 1380),
+"type": "Multiply"
+},
+"130": {
+"gui_position": Vector2(-1100, 1240),
+"type": "Add"
+},
+"131": {
+"curve": SubResource("Curve_aiklr"),
+"gui_position": Vector2(-1544.2998, 1260),
+"type": "Curve"
+},
+"132": {
+"curve": SubResource("Curve_tigm1"),
+"gui_position": Vector2(-1544.2998, 1120),
+"type": "Curve"
+},
+"133": {
+"gui_position": Vector2(-2160, 1260),
+"type": "Divide"
+},
+"134": {
+"gui_position": Vector2(-2560, 1240),
+"type": "Constant",
+"value": 216.0
+},
+"135": {
+"gui_position": Vector2(1500, 1200),
+"type": "Max"
+},
+"138": {
+"gui_position": Vector2(1120, 1360),
+"type": "InputX"
+},
+"139": {
+"gui_position": Vector2(1140, 1180),
+"type": "InputY"
+},
+"140": {
+"gui_position": Vector2(1140, 1500),
+"type": "InputZ"
+},
+"141": {
+"gui_position": Vector2(1660, 1280),
+"type": "Max"
+},
+"142": {
+"b": 0.0,
+"gui_position": Vector2(-822.3134, -352.42004),
+"type": "Max"
+},
+"143": {
+"gui_position": Vector2(-2320, -900),
+"type": "InputY"
+},
+"144": {
+"gui_position": Vector2(-2220, -780),
+"type": "Divide"
+},
+"145": {
+"gui_position": Vector2(-2020, -780),
+"type": "Fract"
+},
+"146": {
+"gui_position": Vector2(-2220, -1040),
+"type": "Divide"
+},
+"147": {
+"gui_position": Vector2(-2020, -1040),
+"type": "Fract"
+},
+"148": {
+"gui_position": Vector2(-1420, -980),
+"type": "Add"
+},
+"149": {
+"b": 3.0,
+"gui_position": Vector2(-1780, -1040),
+"type": "Multiply"
+},
+"150": {
+"curve": SubResource("Curve_8uwst"),
+"gui_position": Vector2(-1600, -780),
+"type": "Curve"
+},
+"151": {
+"gui_position": Vector2(-2220, -900),
+"type": "Divide"
+},
+"152": {
+"gui_position": Vector2(-2020, -900),
+"type": "Fract"
+},
+"153": {
+"b": 3.0,
+"gui_position": Vector2(-1780, -900),
+"type": "Multiply"
+},
+"154": {
+"gui_position": Vector2(-2320, -1040),
+"type": "InputX"
+},
+"155": {
+"gui_position": Vector2(-2320, -780),
+"type": "InputZ"
+},
+"156": {
+"b": 3.0,
+"gui_position": Vector2(-1780, -780),
+"type": "Multiply"
+},
+"157": {
+"gui_position": Vector2(-1220, -860),
+"type": "Add"
+},
+"158": {
+"curve": SubResource("Curve_8ts8a"),
+"gui_position": Vector2(-1600, -900),
+"type": "Curve"
+},
+"159": {
+"curve": SubResource("Curve_6amjy"),
+"gui_position": Vector2(-1600, -1040),
+"type": "Curve"
+},
+"160": {
+"gui_position": Vector2(-2620, -920),
+"type": "Constant",
+"value": 2.666
+},
+"161": {
+"gui_position": Vector2(-2260, 1840),
+"type": "InputY"
+},
+"162": {
+"gui_position": Vector2(-2160, 1960),
+"type": "Divide"
+},
+"163": {
+"gui_position": Vector2(-1960, 1960),
+"type": "Fract"
+},
+"164": {
+"gui_position": Vector2(-2160, 1700),
+"type": "Divide"
+},
+"165": {
+"gui_position": Vector2(-1960, 1700),
+"type": "Fract"
+},
+"166": {
+"gui_position": Vector2(-1360, 1760),
+"type": "Add"
+},
+"167": {
+"b": 3.0,
+"gui_position": Vector2(-1720, 1700),
+"type": "Multiply"
+},
+"168": {
+"curve": SubResource("Curve_j6xhd"),
+"gui_position": Vector2(-1544.2998, 1962.2065),
+"type": "Curve"
+},
+"169": {
+"gui_position": Vector2(-1960, 1840),
+"type": "Fract"
+},
+"170": {
+"b": 3.0,
+"gui_position": Vector2(-1720, 1840),
+"type": "Multiply"
+},
+"171": {
+"gui_position": Vector2(-2260, 1700),
+"type": "InputX"
+},
+"172": {
+"gui_position": Vector2(-2260, 1960),
+"type": "InputZ"
+},
+"173": {
+"b": 3.0,
+"gui_position": Vector2(-1720, 1960),
+"type": "Multiply"
+},
+"174": {
+"gui_position": Vector2(-1100, 1820),
+"type": "Add"
+},
+"175": {
+"curve": SubResource("Curve_hmok8"),
+"gui_position": Vector2(-1544.2998, 1840),
+"type": "Curve"
+},
+"176": {
+"curve": SubResource("Curve_8rwo7"),
+"gui_position": Vector2(-1544.2998, 1700),
+"type": "Curve"
+},
+"177": {
+"gui_position": Vector2(-2160, 1840),
+"type": "Divide"
+},
+"178": {
+"gui_position": Vector2(-2560, 1820),
+"type": "Constant",
+"value": 648.0
+},
+"179": {
+"gui_position": Vector2(-840, 1880),
+"type": "Max"
+},
+"180": {
+"gui_position": Vector2(-2240, 2400),
+"type": "InputY"
+},
+"181": {
+"gui_position": Vector2(-2140, 2520),
+"type": "Divide"
+},
+"182": {
+"gui_position": Vector2(-1940, 2520),
+"type": "Fract"
+},
+"183": {
+"gui_position": Vector2(-2140, 2260),
+"type": "Divide"
+},
+"184": {
+"gui_position": Vector2(-1940, 2260),
+"type": "Fract"
+},
+"185": {
+"gui_position": Vector2(-1340, 2320),
+"type": "Add"
+},
+"186": {
+"b": 3.0,
+"gui_position": Vector2(-1700, 2260),
+"type": "Multiply"
+},
+"187": {
+"curve": SubResource("Curve_ycy7l"),
+"gui_position": Vector2(-1524.2998, 2522.2065),
+"type": "Curve"
+},
+"188": {
+"gui_position": Vector2(-1940, 2400),
+"type": "Fract"
+},
+"189": {
+"b": 3.0,
+"gui_position": Vector2(-1700, 2400),
+"type": "Multiply"
+},
+"190": {
+"gui_position": Vector2(-2240, 2260),
+"type": "InputX"
+},
+"191": {
+"gui_position": Vector2(-2240, 2520),
+"type": "InputZ"
+},
+"192": {
+"b": 3.0,
+"gui_position": Vector2(-1700, 2520),
+"type": "Multiply"
+},
+"193": {
+"curve": SubResource("Curve_28f4v"),
+"gui_position": Vector2(-1524.2998, 2402.2065),
+"type": "Curve"
+},
+"194": {
+"curve": SubResource("Curve_kkl0g"),
+"gui_position": Vector2(-1524.2998, 2262.2063),
+"type": "Curve"
+},
+"195": {
+"gui_position": Vector2(-2140, 2400),
+"type": "Divide"
+},
+"196": {
+"gui_position": Vector2(-1080, 2380),
+"type": "Add"
+},
+"197": {
+"gui_position": Vector2(-2540, 2380),
+"type": "Constant",
+"value": 1944.0
+},
+"198": {
+"gui_position": Vector2(-840, 2320),
+"type": "Max"
+},
+"4": {
+"auto_connect": true,
+"gui_position": Vector2(1920, 1240),
+"type": "OutputSDF"
+},
+"55": {
+"gui_position": Vector2(-2220, -340),
+"type": "Divide"
+},
+"56": {
+"gui_position": Vector2(-2020, -340),
+"type": "Fract"
+},
+"57": {
+"b": 3.0,
+"gui_position": Vector2(-1780, -340),
+"type": "Multiply"
+},
+"59": {
+"gui_position": Vector2(-2320, -480),
+"type": "InputX"
+},
+"6": {
+"gui_position": Vector2(-2220, -480),
+"type": "Divide"
+},
+"60": {
+"gui_position": Vector2(-2320, -220),
+"type": "InputZ"
+},
+"65": {
+"gui_position": Vector2(-2320, -340),
+"type": "InputY"
+},
+"66": {
+"curve": SubResource("Curve_scnge"),
+"gui_position": Vector2(-1600, -220),
+"type": "Curve"
+},
+"67": {
+"gui_position": Vector2(-2220, -220),
+"type": "Divide"
+},
+"68": {
+"gui_position": Vector2(-2020, -220),
+"type": "Fract"
+},
+"69": {
+"b": 3.0,
+"gui_position": Vector2(-1780, -220),
+"type": "Multiply"
+},
+"7": {
+"gui_position": Vector2(-2020, -480),
+"type": "Fract"
+},
+"70": {
+"gui_position": Vector2(-2620, -360),
+"type": "Constant",
+"value": 8.0
+},
+"72": {
+"gui_position": Vector2(-1420, -420),
+"type": "Add"
+},
+"73": {
+"gui_position": Vector2(-1220, -300),
+"type": "Add"
+},
+"74": {
+"b": 1.0,
+"gui_position": Vector2(420, 1000),
+"type": "Subtract"
+},
+"76": {
+"curve": SubResource("Curve_ab0wm"),
+"gui_position": Vector2(-1600, -340),
+"type": "Curve"
+},
+"77": {
+"curve": SubResource("Curve_vs58m"),
+"gui_position": Vector2(-1600, -480),
+"type": "Curve"
+},
+"78": {
+"gui_position": Vector2(-2320, 180),
+"type": "InputY"
+},
+"79": {
+"gui_position": Vector2(-2220, 300),
+"type": "Divide"
+},
+"8": {
+"b": 3.0,
+"gui_position": Vector2(-1780, -480),
+"type": "Multiply"
+},
+"80": {
+"gui_position": Vector2(-2020, 300),
+"type": "Fract"
+},
+"81": {
+"gui_position": Vector2(-2620, 160),
+"type": "Constant",
+"value": 24.0
+},
+"82": {
+"gui_position": Vector2(-2220, 40),
+"type": "Divide"
+},
+"83": {
+"gui_position": Vector2(-2020, 40),
+"type": "Fract"
+},
+"84": {
+"gui_position": Vector2(-1420, 100),
+"type": "Add"
+},
+"85": {
+"b": 3.0,
+"gui_position": Vector2(-1780, 40),
+"type": "Multiply"
+},
+"86": {
+"curve": SubResource("Curve_i50o2"),
+"gui_position": Vector2(-1600, 300),
+"type": "Curve"
+},
+"87": {
+"gui_position": Vector2(-2220, 180),
+"type": "Divide"
+},
+"88": {
+"gui_position": Vector2(-2020, 180),
+"type": "Fract"
+},
+"89": {
+"b": 3.0,
+"gui_position": Vector2(-1780, 180),
+"type": "Multiply"
+},
+"90": {
+"gui_position": Vector2(-2320, 40),
+"type": "InputX"
+},
+"91": {
+"gui_position": Vector2(-2320, 300),
+"type": "InputZ"
+},
+"92": {
+"b": 3.0,
+"gui_position": Vector2(-1780, 300),
+"type": "Multiply"
+},
+"93": {
+"gui_position": Vector2(-1220, 220),
+"type": "Add"
+},
+"94": {
+"curve": SubResource("Curve_hb3kh"),
+"gui_position": Vector2(-1600, 180),
+"type": "Curve"
+},
+"95": {
+"curve": SubResource("Curve_twvdc"),
+"gui_position": Vector2(-1600, 40),
+"type": "Curve"
+},
+"96": {
+"gui_position": Vector2(-840, 0),
+"type": "Max"
+},
+"97": {
+"gui_position": Vector2(-840, 500),
+"type": "Max"
+},
+"98": {
+"gui_position": Vector2(-820, 1160),
+"type": "Max"
+},
+"99": {
+"gui_position": Vector2(-2280, 700),
+"type": "InputY"
+}
+},
+"version": 2
+}

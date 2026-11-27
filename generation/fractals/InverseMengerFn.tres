@@ -1,0 +1,110 @@
+[gd_resource type="VoxelGraphFunction" format=3 uid="uid://dg7wa5ioputdu"]
+
+[sub_resource type="Curve" id="Curve_l1y46"]
+_limits = [0.0, 1.0, 0.0, 3.0]
+_data = [Vector2(1, 0), 0.0, 0.0, 1, 0, Vector2(1.001, 0.8), 0.0, 0.0, 0, 0, Vector2(1.5000001, 1), 0.0, 0.0, 0, 0, Vector2(2, 0.8), 0.0, 0.0, 0, 0, Vector2(2.01, 0), 0.0, 0.0, 0, 0]
+point_count = 5
+
+[sub_resource type="Curve" id="Curve_v573l"]
+_limits = [0.0, 1.0, 0.0, 3.0]
+_data = [Vector2(1, 0), 0.0, 0.0, 1, 0, Vector2(1.001, 0.8), 0.0, 0.0, 0, 0, Vector2(1.5000001, 1), 0.0, 0.0, 0, 0, Vector2(2, 0.8), 0.0, 0.0, 0, 0, Vector2(2.01, 0), 0.0, 0.0, 0, 0]
+point_count = 5
+
+[sub_resource type="Curve" id="Curve_orrll"]
+_limits = [0.0, 1.0, 0.0, 3.0]
+_data = [Vector2(1, 0), 0.0, 0.0, 1, 0, Vector2(1.001, 0.8), 0.0, 0.0, 0, 0, Vector2(1.5000001, 1), 0.0, 0.0, 0, 0, Vector2(2, 0.8), 0.0, 0.0, 0, 0, Vector2(2.01, 0), 0.0, 0.0, 0, 0]
+point_count = 5
+
+[resource]
+graph_data = {
+"connections": [[1, 0, 10, 0], [2, 0, 3, 0], [3, 0, 15, 0], [5, 0, 6, 0], [6, 0, 8, 0], [7, 0, 16, 0], [8, 0, 23, 0], [10, 0, 11, 0], [11, 0, 12, 0], [12, 0, 24, 0], [13, 0, 5, 0], [14, 0, 2, 0], [15, 0, 25, 0], [16, 0, 22, 0], [19, 0, 5, 1], [19, 0, 10, 1], [19, 0, 2, 1], [25, 0, 16, 1], [23, 0, 7, 0], [24, 0, 7, 1]],
+"nodes": {
+"1": {
+"gui_position": Vector2(-2330.2886, 129.45367),
+"type": "InputY"
+},
+"10": {
+"gui_position": Vector2(-2230.2886, 129.45367),
+"type": "Divide"
+},
+"11": {
+"gui_position": Vector2(-2030.2887, 129.45367),
+"type": "Fract"
+},
+"12": {
+"b": 3.0,
+"gui_position": Vector2(-1790.2887, 129.45367),
+"type": "Multiply"
+},
+"13": {
+"gui_position": Vector2(-2330.2886, -10.546333),
+"type": "InputX"
+},
+"14": {
+"gui_position": Vector2(-2330.2886, 249.45367),
+"type": "InputZ"
+},
+"15": {
+"b": 3.0,
+"gui_position": Vector2(-1790.2887, 249.45367),
+"type": "Multiply"
+},
+"16": {
+"gui_position": Vector2(-1080, 160),
+"type": "Add"
+},
+"19": {
+"gui_position": Vector2(-2640, 120),
+"name": &"Scale",
+"type": "CustomInput"
+},
+"2": {
+"gui_position": Vector2(-2230.2886, 249.45367),
+"type": "Divide"
+},
+"22": {
+"auto_connect": true,
+"gui_position": Vector2(-880, 160),
+"type": "OutputSDF"
+},
+"23": {
+"curve": SubResource("Curve_v573l"),
+"gui_position": Vector2(-1600, 0),
+"type": "Curve"
+},
+"24": {
+"curve": SubResource("Curve_orrll"),
+"gui_position": Vector2(-1600, 140),
+"type": "Curve"
+},
+"25": {
+"curve": SubResource("Curve_l1y46"),
+"gui_position": Vector2(-1600, 260),
+"type": "Curve"
+},
+"3": {
+"gui_position": Vector2(-2030.2887, 249.45367),
+"type": "Fract"
+},
+"5": {
+"gui_position": Vector2(-2230.2886, -10.546333),
+"type": "Divide"
+},
+"6": {
+"gui_position": Vector2(-2030.2887, -10.546333),
+"type": "Fract"
+},
+"7": {
+"gui_position": Vector2(-1340, 40),
+"type": "Add"
+},
+"8": {
+"b": 3.0,
+"gui_position": Vector2(-1790.2887, -10.546333),
+"type": "Multiply"
+}
+},
+"version": 2
+}
+input_definitions = [["x", "InputX", 0], ["y", "InputY", 0], ["z", "InputZ", 0], ["Scale", "CustomInput", 0]]
+output_definitions = [["sdf", "OutputSDF", 0]]

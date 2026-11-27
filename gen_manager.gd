@@ -11,15 +11,23 @@ var PiercingFlamePrefab = preload("res://piercing_flame.tscn")
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
+	var angleFromOrigin = 200;
+	var dist = minHorizDist;
+	
 	for i in clustersToPlace:
 		
 		
 		var height = (randf() - 0.5) * 2 * heightRange;
-		var horizontalPos : Vector2 = _random_inside_unit_circle()
-		horizontalPos *= maxHorizDist;
 		
-		if horizontalPos.length() < minHorizDist:
-			continue
+		angleFromOrigin += 76;
+		dist += (maxHorizDist - minHorizDist)/clustersToPlace;
+		
+		var horizontalPos = Vector2(dist, 0).rotated(deg_to_rad(angleFromOrigin))
+		#var horizontalPos : Vector2 = _random_inside_unit_circle()
+		#horizontalPos *= maxHorizDist;
+		
+		#if horizontalPos.length() < minHorizDist:
+			#continue
 		
 		
 		for j in 3:
